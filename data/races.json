@@ -1,35 +1,5 @@
 [
   {
-    "slug": "ironman-cozumel",
-    "name": "IRONMAN Cozumel",
-    "name_en": "IRONMAN Cozumel",
-    "race_type": "ironman",
-    "date": "2026-11-22",
-    "course_factor_swim": 0.92,
-    "course_factor_bike": 1.02,
-    "course_factor_run": 1.04
-  },
-  {
-    "slug": "estra-firenze-marathon",
-    "name": "Estra Firenze Marathon",
-    "name_en": "Estra Florence Marathon",
-    "race_type": "marathon",
-    "date": "2026-11-29",
-    "course_factor_swim": 0,
-    "course_factor_bike": 0,
-    "course_factor_run": 0.98
-  },
-  {
-    "slug": "marathon-de-la-rochelle",
-    "name": "Marathon de La Rochelle",
-    "name_en": "La Rochelle Marathon",
-    "race_type": "marathon",
-    "date": "2026-11-29",
-    "course_factor_swim": 0,
-    "course_factor_bike": 0,
-    "course_factor_run": 0.97
-  },
-  {
     "slug": "ironman-western-australia",
     "name": "IRONMAN Western Australia",
     "name_en": "IRONMAN Western Australia",
