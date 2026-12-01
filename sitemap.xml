@@ -2769,4 +2769,16 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://race-mind.com/events/stuttgart-lauf-en.html"/>
     <priority>0.7</priority>
   </url>
+  <url>
+    <loc>https://race-mind.com/geschenk.html</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://race-mind.com/geschenk.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://race-mind.com/gift.html"/>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://race-mind.com/gift.html</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://race-mind.com/geschenk.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://race-mind.com/gift.html"/>
+    <priority>0.6</priority>
+  </url>
 </urlset>
