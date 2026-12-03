@@ -15,6 +15,11 @@
    runs without a consent banner (Datenschutz 3.5) — so a visitor who opens
    another page before tapping a store link arrives as `web`. /start/ builds
    the same links with its own copy of this logic.
+
+   Apple and Play only show a campaign above their privacy threshold, which
+   we never reach (03.12.2026), so each tap on one of these links is also
+   counted by the edge function website-tap: campaign, target and page, one
+   beacon, nothing about the visitor (Datenschutz 3.5).
    ══════════════════════════════════════ */
 
 (function () {
@@ -26,6 +31,7 @@
   var IOS_URL = 'https://apps.apple.com/app/apple-store/id6759935305';
   var PLAY_URL = 'https://play.google.com/store/apps/details?id=com.racemind.app';
   var WEB_APP_URL = 'https://app.race-mind.com';
+  var TAP_URL = 'https://pmrtfviekuvbgjzfokzb.supabase.co/functions/v1/website-tap';
 
   var params = new URLSearchParams(window.location.search);
 
@@ -44,11 +50,29 @@
     'utm_source=' + source + '&utm_medium=' + medium + '&utm_campaign=' + campaign
   );
 
+  // One count per tap. text/plain needs no preflight, and sendBeacon still
+  // goes out while the page navigates away to the store.
+  function countTap(target) {
+    if (!navigator.sendBeacon) return;
+    var body = JSON.stringify({ c: campaign, t: target, p: window.location.pathname });
+    try {
+      navigator.sendBeacon(TAP_URL, new Blob([body], { type: 'text/plain' }));
+    } catch (err) {
+      // A lost count must never stand between the visitor and the store.
+      if (window.console) window.console.warn('website-tap', err);
+    }
+  }
+
   document.querySelectorAll('a[href*="id6759935305"]').forEach(function (link) {
     link.setAttribute('href', iosUrl);
+    link.addEventListener('click', function () { countTap('ios'); });
   });
   document.querySelectorAll('a[href^="' + PLAY_URL + '"]').forEach(function (link) {
     link.setAttribute('href', playUrl);
+    link.addEventListener('click', function () { countTap('android'); });
+  });
+  document.querySelectorAll('a[href^="' + WEB_APP_URL + '"]').forEach(function (link) {
+    link.addEventListener('click', function () { countTap('web'); });
   });
 
   // The web app links ("Web-App" in the nav, "Zur Web-App" under the prices)
