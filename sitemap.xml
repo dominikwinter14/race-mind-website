@@ -514,6 +514,18 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://race-mind.com/events/vr-bank-halbmarathon-koblenz.html</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://race-mind.com/events/vr-bank-halbmarathon-koblenz.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://race-mind.com/events/vr-bank-halbmarathon-koblenz-en.html"/>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://race-mind.com/events/vr-bank-halbmarathon-koblenz-en.html</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://race-mind.com/events/vr-bank-halbmarathon-koblenz.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://race-mind.com/events/vr-bank-halbmarathon-koblenz-en.html"/>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://race-mind.com/events/ironman-70-3-venice-jesolo.html</loc>
     <xhtml:link rel="alternate" hreflang="de" href="https://race-mind.com/events/ironman-70-3-venice-jesolo.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://race-mind.com/events/ironman-70-3-venice-jesolo-en.html"/>
@@ -607,6 +619,18 @@
     <loc>https://race-mind.com/events/prague-marathon-en.html</loc>
     <xhtml:link rel="alternate" hreflang="de" href="https://race-mind.com/events/prague-marathon.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://race-mind.com/events/prague-marathon-en.html"/>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://race-mind.com/events/traunsteiner-halbmarathon.html</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://race-mind.com/events/traunsteiner-halbmarathon.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://race-mind.com/events/traunsteiner-halbmarathon-en.html"/>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://race-mind.com/events/traunsteiner-halbmarathon-en.html</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://race-mind.com/events/traunsteiner-halbmarathon.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://race-mind.com/events/traunsteiner-halbmarathon-en.html"/>
     <priority>0.7</priority>
   </url>
   <url>
