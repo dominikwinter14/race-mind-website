@@ -1,25 +1,5 @@
 [
   {
-    "slug": "ironman-western-australia",
-    "name": "IRONMAN Western Australia",
-    "name_en": "IRONMAN Western Australia",
-    "race_type": "ironman",
-    "date": "2026-12-06",
-    "course_factor_swim": 0.98,
-    "course_factor_bike": 0.98,
-    "course_factor_run": 1
-  },
-  {
-    "slug": "valencia-marathon",
-    "name": "Valencia Marathon",
-    "name_en": "Valencia Marathon",
-    "race_type": "marathon",
-    "date": "2026-12-06",
-    "course_factor_swim": 0,
-    "course_factor_bike": 0,
-    "course_factor_run": 0.94
-  },
-  {
     "slug": "egmond-halve-marathon",
     "name": "Egmond Halve Marathon",
     "name_en": "Egmond Half Marathon",
@@ -1608,6 +1588,16 @@
     "course_factor_swim": 0,
     "course_factor_bike": 0,
     "course_factor_run": 1
+  },
+  {
+    "slug": "natureman-var",
+    "name": "Natureman Var",
+    "name_en": "Natureman Var",
+    "race_type": "half_ironman",
+    "date": "2027-09-25",
+    "course_factor_swim": 1,
+    "course_factor_bike": 1.1,
+    "course_factor_run": 1.06
   },
   {
     "slug": "generali-berlin-marathon",
