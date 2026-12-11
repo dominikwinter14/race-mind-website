@@ -1426,8 +1426,8 @@
     "race_type": "half_ironman",
     "date": "2027-09-05",
     "course_factor_swim": 1,
-    "course_factor_bike": 1,
-    "course_factor_run": 1
+    "course_factor_bike": 1.01,
+    "course_factor_run": 1.01
   },
   {
     "slug": "dresdenhalf",
@@ -1456,8 +1456,8 @@
     "race_type": "half_ironman",
     "date": "2027-09-05",
     "course_factor_swim": 0.95,
-    "course_factor_bike": 0.95,
-    "course_factor_run": 0.9
+    "course_factor_bike": 0.98,
+    "course_factor_run": 1
   },
   {
     "slug": "challenge-almere-amsterdam",
