@@ -40,7 +40,7 @@
       </div>
 
       <h1>Privacy Policy</h1>
-      <p class="legal-meta">Version 1.23 &middot; Last updated: December 2026</p>
+      <p class="legal-meta">Version 1.24 &middot; Last updated: December 2026</p>
 
       <hr>
 
@@ -93,7 +93,7 @@
           <tr><td><strong>Intervals.icu</strong></td><td>Training activities and performance data</td><td>Training analysis, plan optimization</td></tr>
           <tr><td><strong>Garmin Connect</strong></td><td>Training activities (duration, distance, pace, heart rate, power, lap data, elevation, cadence, device name); daily wellness summaries (resting heart rate, steps, respiration rate); sleep (duration, score, quality); heart rate variability (HRV) &ndash; see Section 6.8</td><td>Training analysis, baseline calculation, training readiness, workout push to watch</td></tr>
           <tr><td><strong>ROUVY</strong></td><td>Completed indoor rides (duration, distance, elevation gain, energy expenditure, normalized power, intensity factor, training stress score) &ndash; see Section 6.9</td><td>Training analysis, matching planned bike sessions, workout push to ROUVY</td></tr>
-          <tr><td><strong>Apple Health / HealthKit</strong> (iOS)</td><td>Heart rate variability (HRV SDNN), resting heart rate, sleep duration and stages</td><td>Recovery assessment, training readiness</td></tr>
+          <tr><td><strong>Apple Health / HealthKit</strong> (iOS)</td><td>Heart rate variability (HRV SDNN), resting heart rate, heart rate during sleep (read only on the device to calculate the resting heart rate, and not stored), sleep duration and stages</td><td>Recovery assessment, training readiness</td></tr>
           <tr><td><strong>Google Health Connect</strong> (Android)</td><td>Heart rate variability (HRV RMSSD), resting heart rate, sleep sessions and stages</td><td>Recovery assessment, training readiness</td></tr>
         </tbody>
       </table>
@@ -311,6 +311,7 @@
       <ul>
         <li><strong>Heart rate variability (HRV)</strong> &ndash; SDNN (iOS) or RMSSD (Android)</li>
         <li><strong>Resting heart rate</strong></li>
+        <li><strong>Heart rate during sleep</strong> (iOS only; read only on the device to calculate the resting heart rate, and not stored)</li>
         <li><strong>Sleep duration and stages</strong> (e.g., deep sleep, REM, light sleep)</li>
       </ul>
       <p>This data is used to calculate your daily <strong>Training Readiness</strong> &ndash; a recovery indicator that helps you decide whether to train as planned, reduce intensity, or take a rest day.</p>
@@ -320,7 +321,7 @@
         <li>Daily summaries (HRV, resting HR, sleep duration) are transmitted to our database (Supabase, EU) and stored there, linked to your user ID</li>
         <li>If you also have Intervals.icu connected, health data from that source takes priority; Apple Health / Health Connect data only fills in missing values</li>
         <li>The <strong>raw values</strong> from Apple Health / Health Connect (HRV, resting heart rate, sleep stages) are <strong>never</strong> shared with third parties, used for advertising, or sent directly to AI services. Training metrics derived from them (e.g., thresholds, recovery status) may be included in AI-based coaching text generation (see Section 6.1). Injury information you enter during onboarding may also be included in those texts.</li>
-        <li>On first connection, the App backfills the last 14 days of health data to establish a stable baseline</li>
+        <li>On first connection, the App backfills the last 28 days of health data to establish a stable baseline</li>
       </ul>
       <p>Connecting Apple Health or Health Connect is <strong>entirely optional</strong>. You can use all other features of the App without it. You can disconnect at any time in the App under Settings &rarr; Connections, which stops further data synchronization. Previously synced data remains in your account until you request deletion.</p>
       <ul>
