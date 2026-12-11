@@ -238,6 +238,18 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://race-mind.com/events/venloop-halbmarathon.html</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://race-mind.com/events/venloop-halbmarathon.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://race-mind.com/events/venloop-halbmarathon-en.html"/>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://race-mind.com/events/venloop-halbmarathon-en.html</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://race-mind.com/events/venloop-halbmarathon.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://race-mind.com/events/venloop-halbmarathon-en.html"/>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://race-mind.com/events/paderborner-osterlauf.html</loc>
     <xhtml:link rel="alternate" hreflang="de" href="https://race-mind.com/events/paderborner-osterlauf.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://race-mind.com/events/paderborner-osterlauf-en.html"/>
@@ -703,6 +715,18 @@
     <loc>https://race-mind.com/events/regensburg-marathon-en.html</loc>
     <xhtml:link rel="alternate" hreflang="de" href="https://race-mind.com/events/regensburg-marathon.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://race-mind.com/events/regensburg-marathon-en.html"/>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://race-mind.com/events/triman-70-3.html</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://race-mind.com/events/triman-70-3.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://race-mind.com/events/triman-70-3-en.html"/>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://race-mind.com/events/triman-70-3-en.html</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://race-mind.com/events/triman-70-3.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://race-mind.com/events/triman-70-3-en.html"/>
     <priority>0.7</priority>
   </url>
   <url>
@@ -1690,6 +1714,18 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://race-mind.com/events/moret-triathlon-mitteldistanz.html</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://race-mind.com/events/moret-triathlon-mitteldistanz.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://race-mind.com/events/moret-triathlon-mitteldistanz-en.html"/>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://race-mind.com/events/moret-triathlon-mitteldistanz-en.html</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://race-mind.com/events/moret-triathlon-mitteldistanz.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://race-mind.com/events/moret-triathlon-mitteldistanz-en.html"/>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://race-mind.com/events/triathlon-basel-mitteldistanz.html</loc>
     <xhtml:link rel="alternate" hreflang="de" href="https://race-mind.com/events/triathlon-basel-mitteldistanz.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://race-mind.com/events/triathlon-basel-mitteldistanz-en.html"/>
@@ -1762,6 +1798,18 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://race-mind.com/events/aloha-tri-mondseeland-mitteldistanz.html</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://race-mind.com/events/aloha-tri-mondseeland-mitteldistanz.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://race-mind.com/events/aloha-tri-mondseeland-mitteldistanz-en.html"/>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://race-mind.com/events/aloha-tri-mondseeland-mitteldistanz-en.html</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://race-mind.com/events/aloha-tri-mondseeland-mitteldistanz.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://race-mind.com/events/aloha-tri-mondseeland-mitteldistanz-en.html"/>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://race-mind.com/events/dresdenhalf.html</loc>
     <xhtml:link rel="alternate" hreflang="de" href="https://race-mind.com/events/dresdenhalf.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://race-mind.com/events/dresdenhalf-en.html"/>
@@ -1771,6 +1819,18 @@
     <loc>https://race-mind.com/events/dresdenhalf-en.html</loc>
     <xhtml:link rel="alternate" hreflang="de" href="https://race-mind.com/events/dresdenhalf.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://race-mind.com/events/dresdenhalf-en.html"/>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://race-mind.com/events/ironman-70-3-maastricht-limburg.html</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://race-mind.com/events/ironman-70-3-maastricht-limburg.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://race-mind.com/events/ironman-70-3-maastricht-limburg-en.html"/>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://race-mind.com/events/ironman-70-3-maastricht-limburg-en.html</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://race-mind.com/events/ironman-70-3-maastricht-limburg.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://race-mind.com/events/ironman-70-3-maastricht-limburg-en.html"/>
     <priority>0.7</priority>
   </url>
   <url>

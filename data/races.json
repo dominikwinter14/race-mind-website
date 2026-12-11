@@ -120,6 +120,16 @@
     "course_factor_run": 1
   },
   {
+    "slug": "venloop-halbmarathon",
+    "name": "Venloop Halbmarathon",
+    "name_en": "Venloop Half Marathon",
+    "race_type": "half_marathon",
+    "date": "2027-03-21",
+    "course_factor_swim": 1,
+    "course_factor_bike": 1,
+    "course_factor_run": 1
+  },
+  {
     "slug": "paderborner-osterlauf",
     "name": "Paderborner Osterlauf",
     "name_en": "Paderborn Easter Run",
@@ -507,6 +517,16 @@
     "date": "2027-05-09",
     "course_factor_swim": 0,
     "course_factor_bike": 0,
+    "course_factor_run": 1
+  },
+  {
+    "slug": "triman-70-3",
+    "name": "Triman 70.3",
+    "name_en": "Triman 70.3",
+    "race_type": "half_ironman",
+    "date": "2027-05-09",
+    "course_factor_swim": 1,
+    "course_factor_bike": 0.99,
     "course_factor_run": 1
   },
   {
@@ -1330,6 +1350,16 @@
     "course_factor_run": 0.99
   },
   {
+    "slug": "moret-triathlon-mitteldistanz",
+    "name": "Moret-Triathlon Mitteldistanz",
+    "name_en": "Moret Triathlon Middle Distance",
+    "race_type": "half_ironman",
+    "date": "2027-08-29",
+    "course_factor_swim": 1,
+    "course_factor_bike": 0.99,
+    "course_factor_run": 1.01
+  },
+  {
     "slug": "triathlon-basel-mitteldistanz",
     "name": "Triathlon Basel Mitteldistanz",
     "name_en": "Triathlon Basel Middle Distance",
@@ -1390,6 +1420,16 @@
     "course_factor_run": 1.5
   },
   {
+    "slug": "aloha-tri-mondseeland-mitteldistanz",
+    "name": "ALOHA TRI Mondseeland Mitteldistanz",
+    "name_en": "ALOHA TRI Mondseeland Middle Distance",
+    "race_type": "half_ironman",
+    "date": "2027-09-05",
+    "course_factor_swim": 1,
+    "course_factor_bike": 1,
+    "course_factor_run": 1
+  },
+  {
     "slug": "dresdenhalf",
     "name": "DresdenHALF",
     "name_en": "DresdenHALF",
@@ -1398,6 +1438,16 @@
     "course_factor_swim": 0,
     "course_factor_bike": 0,
     "course_factor_run": 0.98
+  },
+  {
+    "slug": "ironman-70-3-maastricht-limburg",
+    "name": "IRONMAN 70.3 Maastricht-Limburg",
+    "name_en": "IRONMAN 70.3 Maastricht-Limburg",
+    "race_type": "half_ironman",
+    "date": "2027-09-05",
+    "course_factor_swim": 1,
+    "course_factor_bike": 0.99,
+    "course_factor_run": 1
   },
   {
     "slug": "koeln-triathlon-mitteldistanz",
