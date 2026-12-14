@@ -1570,6 +1570,18 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://race-mind.com/events/ironman-70-3-hradec-kralove.html</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://race-mind.com/events/ironman-70-3-hradec-kralove.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://race-mind.com/events/ironman-70-3-hradec-kralove-en.html"/>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://race-mind.com/events/ironman-70-3-hradec-kralove-en.html</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://race-mind.com/events/ironman-70-3-hradec-kralove.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://race-mind.com/events/ironman-70-3-hradec-kralove-en.html"/>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://race-mind.com/events/nordschwarzwald-triathlon-langdistanz.html</loc>
     <xhtml:link rel="alternate" hreflang="de" href="https://race-mind.com/events/nordschwarzwald-triathlon-langdistanz.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://race-mind.com/events/nordschwarzwald-triathlon-langdistanz-en.html"/>
