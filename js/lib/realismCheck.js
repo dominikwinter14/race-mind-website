@@ -1065,7 +1065,7 @@ function interpolateFromVDOT(table, vdot, col) {
 // ══════════════════════════════════════════════════════════
 // POST-REALISM WRITE: Prognose → Supabase (nur onboarding/hybrid)
 // ══════════════════════════════════════════════════════════
-export async function writePrognosisToSupabase({ supabase, userId, prognosis, editedFields = [], stated = { run: true, bike: true, swim: true }, }) {
+export async function writePrognosisToSupabase({ supabase, userId, prognosis, editedFields = [], stated = { run: true, bike: true, swim: true }, offerOnboardingFtpProof = false, }) {
     if (!supabase || !userId || !prognosis) {
         return { error: true, code: 'MISSING_INPUT', detail: 'supabase, userId, prognosis required' };
     }
@@ -1200,6 +1200,10 @@ export async function writePrognosisToSupabase({ supabase, userId, prognosis, ed
     });
     if (historyError) {
         return { error: true, code: 'HISTORY_INSERT_FAILED', detail: historyError.message };
+    }
+    if (offerOnboardingFtpProof && !prognosis.exact?.bike && (prognosis.source_bike ?? prognosis.source) === 'onboarding'
+        && existing?.current_ftp_estimated == null && nextFtp != null && !editedFields.includes('ftp_watts')) {
+        return { upserted: true, adoptedFtp: { value: nextFtp, writtenAt: now } };
     }
     return { upserted: true };
 }

@@ -13,6 +13,7 @@
   <link rel="stylesheet" href="fonts.css">
   <link rel="stylesheet" href="style.css">
   <link rel="stylesheet" href="concept.css">
+  <link rel="stylesheet" href="home-v2.css">
   <script src="/js/store-buttons.js"></script>
   <script defer src="/js/store-links.js"></script>
   <script type="application/ld+json">
@@ -57,28 +58,19 @@
     </div>
   </nav>
 
-  <!-- ════════════ HERO — Q&A SELF-SELECTION ════════════ -->
-  <header class="hero hero--fullbleed" id="hero">
-    <div class="hero-bg"></div>
-    <div class="hero-overlay"></div>
+  <main>
+  <header class="hero hero--fullbleed" id="hero" data-home-hero>
     <div class="container hero-content hero-split">
       <div class="hero-text">
         <div class="lang-toggle lang-toggle--hero">
           <a href="index.html" class="active">DE</a>
           <a href="index-en.html">EN</a>
         </div>
-        <p class="hero-eyebrow reveal">RaceMind &ndash; Dein Coach f&uuml;r Triathlon und Laufen</p>
-        <p class="hero-scope reveal">5&nbsp;km &middot; 10&nbsp;km &middot; Halbmarathon &middot; Marathon &middot; Triathlon: Sprint bis Langdistanz</p>
-        <div class="hero-questions reveal">
-          <a href="#q1" class="hero-q active" data-q="0">Die Zielzeit steht &ndash; <span>aber der Weg dahin noch nicht?</span></a>
-          <a href="#q2" class="hero-q" data-q="1">F&uuml;r den Ironman angemeldet &ndash; <span>aber keine Ahnung, wo du anfangen sollst?</span></a>
-          <a href="#q3" class="hero-q" data-q="2">Ein Coach w&uuml;rde helfen &ndash; <span>aber nicht f&uuml;r 200&nbsp;&euro; im Monat?</span></a>
-        </div>
-        <div class="hero-answer reveal">
-          <p class="hero-answer-lead">Dann fehlt dir nicht Disziplin. Dir fehlt die richtige Struktur.</p>
-          <p>RaceMind ist dein digitaler Coach &ndash; f&uuml;r Anf&auml;nger und Fortgeschrittene. Er plant dein Training auf dein Ziel, dein Level und deine Woche &ndash; und erkl&auml;rt dir, warum.</p>
-        </div>
-        <div class="hero-cta reveal">
+        <p class="hero-eyebrow">RaceMind</p>
+        <h1 class="hero-title">Dein Coach f&uuml;r <span>Triathlon und Laufen.</span></h1>
+        <p class="hero-scope">5&nbsp;km &middot; 10&nbsp;km &middot; Halbmarathon &middot; Marathon &middot; Triathlon: Sprint bis Langdistanz</p>
+        <p class="hero-sub">RaceMind plant dein Training auf dein Ziel, dein Level und deine Woche &ndash; und erkl&auml;rt dir, warum.</p>
+        <div class="hero-cta">
           <a href="https://apps.apple.com/app/race-mind/id6759935305" class="store-btn store-btn--ios">
             <svg class="store-icon" viewBox="0 0 24 24" fill="currentColor"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.8-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/></svg>
             App Store
@@ -89,20 +81,26 @@
           </a>
           <a href="#how-it-works" class="btn btn-secondary">So funktioniert's</a>
         </div>
+        <a class="home-rating" href="#testimonials"><span aria-hidden="true">&#9733;</span> 5,0 von 5 Sternen &middot; 111 Bewertungen</a>
       </div>
-      <div class="hero-mockup reveal">
-        <img src="images/app-home-light-800.webp" srcset="images/app-home-light-600.webp 600w, images/app-home-light-800.webp 800w" sizes="(max-width: 768px) 265px, (max-width: 1024px) 380px, 320px" class="hero-shot is-active" data-q="0" alt="RaceMind App &ndash; Home mit Renn-Countdown, Wochenfortschritt und Einheiten der Woche">
-        <img src="images/hero-plan-800.webp" srcset="images/hero-plan-600.webp 600w, images/hero-plan-800.webp 800w" sizes="(max-width: 768px) 265px, (max-width: 1024px) 380px, 320px" fetchpriority="low" class="hero-shot" data-q="1" alt="RaceMind App &ndash; Trainingsplan mit Phasen">
-        <img src="images/app-coach-chat-800.webp" srcset="images/app-coach-chat-600.webp 600w, images/app-coach-chat-800.webp 800w" sizes="(max-width: 768px) 265px, (max-width: 1024px) 380px, 320px" fetchpriority="low" class="hero-shot" data-q="2" alt="RaceMind App &ndash; Coach-Chat mit Quick Actions">
-      </div>
+      <figure class="home-hero-device">
+        <img class="home-hero-shot is-active" width="800" height="1636" src="images/app-home-light-800.webp" srcset="images/app-home-light-600.webp 600w, images/app-home-light-800.webp 800w" sizes="(max-width: 768px) 260px, 350px" fetchpriority="high" alt="RaceMind App &ndash; Home mit Renn-Countdown, Wochenfortschritt und Einheiten der Woche">
+        <img class="home-hero-shot" width="800" height="1636" src="images/hero-plan-800.webp" srcset="images/hero-plan-600.webp 600w, images/hero-plan-800.webp 800w" sizes="(max-width: 768px) 260px, 350px" fetchpriority="low" aria-hidden="true" alt="RaceMind App &ndash; Trainingsplan mit Phasen">
+        <img class="home-hero-shot" width="800" height="1636" src="images/app-coach-chat-800.webp" srcset="images/app-coach-chat-600.webp 600w, images/app-coach-chat-800.webp 800w" sizes="(max-width: 768px) 260px, 350px" fetchpriority="low" aria-hidden="true" alt="RaceMind App &ndash; Coach-Chat mit Schnellaktionen">
+      </figure>
+      <ol class="home-questions" role="list">
+        <li><a href="#q1" class="is-active"><span class="home-index" aria-hidden="true">01</span><span>Die Zielzeit steht &ndash; aber der Weg dahin noch nicht?</span></a></li>
+        <li><a href="#q2"><span class="home-index" aria-hidden="true">02</span><span>F&uuml;r den Ironman angemeldet &ndash; aber keine Ahnung, wo du anfangen sollst?</span></a></li>
+        <li><a href="#q3"><span class="home-index" aria-hidden="true">03</span><span>Ein Coach w&uuml;rde helfen &ndash; aber nicht f&uuml;r 200&nbsp;&euro; im Monat?</span></a></li>
+      </ol>
     </div>
   </header>
 
   <!-- ════════════ COMPATIBILITY ════════════ -->
   <section class="section--compat">
     <div class="container">
-      <p class="compat-label reveal">Verbindet sich mit</p>
-      <div class="compat-logos reveal">
+      <p class="compat-label">Verbindet sich mit</p>
+      <div class="compat-logos">
         <img src="images/logo-garmin.webp" alt="Garmin" class="compat-logo compat-logo--natural">
         <img src="images/logo-apple-watch.svg" alt="Apple Watch" class="compat-logo">
         <img src="images/logo-coros.webp" alt="COROS" class="compat-logo compat-logo--natural">
@@ -117,170 +115,127 @@
     </div>
   </section>
 
-  <!-- ════════════ FRAGE 1 — PLATEAU ════════════ -->
-  <section class="section" id="q1">
-    <div class="container grid-2col grid-2col--center">
-      <div class="text-block reveal">
-        <p class="qa-eyebrow"><span class="qa-num">01</span> Warum werde ich nicht schneller?</p>
-        <h2>&bdquo;Ich trainiere &ndash; <span class="gradient-text">aber es geht nicht voran.&ldquo;</span></h2>
-        <p class="qa-lead">Du trainierst regelm&auml;&szlig;ig. Trotzdem stagnieren deine Zeiten. Der h&auml;ufigste Grund: Training ohne klare Struktur &ndash; zu oft mittel-hart, zu selten wirklich locker, zu selten gezielt intensiv. <strong>Das kostet Fortschritt &ndash; oder es endet in einer Verletzung.</strong></p>
-        <ul class="feature-bullets">
-          <li><strong>Periodisierter Plan</strong> &ndash; Wechsel aus Belastung und Erholung, abgestimmt auf deinen Fitnessstand.</li>
-          <li><strong>Klartext nach jeder Einheit</strong> &ndash; was sie gebracht hat, worauf es beim n&auml;chsten Mal ankommt.</li>
-          <li><strong>Du verstehst dein Training</strong> &ndash; physiologische Hintergr&uuml;nde statt blindem Zonen-Abarbeiten.</li>
-          <li><strong>Readiness-Check jeden Morgen</strong> &ndash; &bdquo;Heute kannst du pushen&ldquo; oder &bdquo;Nimm es locker&ldquo;, statt HRV-Charts.</li>
-        </ul>
+  <section class="section home-stage" aria-labelledby="home-stage-title" data-home-stage>
+    <div class="container">
+      <div class="home-section-head">
+        <p class="home-kicker">In der App</p>
+        <h2 class="section-title" id="home-stage-title">Dein Training mit RaceMind.</h2>
       </div>
-      <div class="feature-mockup reveal">
-        <img width="800" height="1636" src="images/app-analyse-800.webp" srcset="images/app-analyse-600.webp 600w, images/app-analyse-800.webp 800w" sizes="300px" loading="lazy" decoding="async" class="mockup-img" alt="Trainingsauswertung mit Route, Kennzahlen, Zeit in den HF-Zonen und Coach-Fazit">
-      </div>
-    </div>
-  </section>
-
-  <!-- ════════════ FRAGE 2 — FIRST-TIMER ════════════ -->
-  <section class="section section--surface-alt" id="q2">
-    <div class="container grid-2col grid-2col--center" style="direction: rtl;">
-      <div class="text-block reveal" style="direction: ltr;">
-        <p class="qa-eyebrow"><span class="qa-num">02</span> Angemeldet ist. Und jetzt?</p>
-        <h2>&bdquo;Der Startplatz steht &ndash; <span class="gradient-text">der Plan fehlt.&ldquo;</span></h2>
-        <p class="qa-lead">Zwischen Anmeldung und Startlinie liegen viele Wochen &ndash; und noch mehr Fragen. Wie viel Training ist genug? Was ist zu viel? Und ist das Ziel &uuml;berhaupt realistisch?</p>
-        <ul class="feature-bullets">
-          <li><strong>Zielzeit-Prognose ab Tag 1</strong> &ndash; wird jede Woche genauer.</li>
-          <li><strong>Plan passend zu deiner Zeit</strong> &ndash; kein 15-Stunden-Plan, wenn du 7 Stunden hast.</li>
-          <li><strong>Sicher ans Ziel</strong> &ndash; die Engine drosselt bewusst: Schutz vor zu hart und zu viel.</li>
-          <li><strong>Verpflegung trainieren, nicht nur planen</strong> &ndash; nach langen Einheiten tr&auml;gst du ein, was du genommen hast, und dein Kohlenhydrat-Ziel steigt Stufe f&uuml;r Stufe bis zum Rennziel (z.&thinsp;B. 60&nbsp;g/h im Marathon). Am Renntag bekommst du dazu den Pacing- und Verpflegungsplan.</li>
-        </ul>
-      </div>
-      <div class="feature-mockup reveal" style="direction: ltr;">
-        <img width="800" height="1636" src="images/hero-plan-marathon-800.webp" srcset="images/hero-plan-marathon-600.webp 600w, images/hero-plan-marathon-800.webp 800w" sizes="300px" loading="lazy" decoding="async" class="mockup-img" alt="Trainingsplan mit Phasen und Volumenverlauf">
-      </div>
-    </div>
-  </section>
-
-  <!-- ════════════ FRAGE 3 — COACH-KOSTEN ════════════ -->
-  <section class="section" id="q3">
-    <div class="container grid-2col grid-2col--center">
-      <div class="text-block reveal">
-        <p class="qa-eyebrow"><span class="qa-num">03</span> Ein Coach w&auml;re gut. Aber 200&nbsp;&euro; im Monat?</p>
-        <h2>&bdquo;Zwischen PDF-Plan <span class="gradient-text">und Premium-Coach.&ldquo;</span></h2>
-        <p class="qa-lead">Ein pers&ouml;nlicher Coach ist f&uuml;r die meisten keine Option &ndash; zu teuer, zu viel Abstimmung. Ein PDF-Plan ist das andere Extrem: g&uuml;nstig, aber niemand, der antwortet. <strong>RaceMind macht professionelle Trainingsplanung zug&auml;nglich &ndash; ab 9,42&nbsp;&euro; im Monat, jederzeit k&uuml;ndbar.</strong></p>
-        <ul class="feature-bullets">
-          <li><strong>Frag, was dich gerade besch&auml;ftigt</strong> &ndash; &bdquo;Am Renntag soll es regnen &ndash; was hei&szlig;t das f&uuml;r mein Pacing?&ldquo; &bdquo;Warum war der lange Lauf so schwer?&ldquo; &bdquo;Wie viele Gels brauche ich?&ldquo;</li>
-          <li><strong>Ein Coach, der antwortet</strong> &ndash; rund um die Uhr, mit deinen Daten und deinem Plan im Kontext.</li>
-          <li><strong>Ein Coach, der handelt</strong> &ndash; &bdquo;Verschieb mein Intervalltraining auf Donnerstag&ldquo; &ndash; erledigt.</li>
-        </ul>
-      </div>
-      <div class="feature-mockup reveal">
-        <img width="800" height="1636" src="images/app-coach-sick-800.webp" srcset="images/app-coach-sick-600.webp 600w, images/app-coach-sick-800.webp 800w" sizes="300px" loading="lazy" decoding="async" class="mockup-img" alt="Coach reagiert auf Krankheit und passt den Plan an">
-      </div>
-    </div>
-  </section>
-
-  <!-- ════════════ WOCHENPLANER ════════════ -->
-  <section class="section section--surface-alt">
-    <div class="container grid-2col grid-2col--center" style="direction: rtl;">
-      <div class="text-block reveal" style="direction: ltr;">
-        <p class="qa-eyebrow"><span class="qa-num">04</span> Wie sieht deine Woche aus?</p>
-        <h2>Dein Plan passt sich deiner Woche an &ndash; <span class="gradient-text">nicht umgekehrt.</span></h2>
-        <p class="qa-lead">Bevor RaceMind plant, fragt der Wochenplaner kurz nach: Wann hast du Zeit? Welche Einheiten stehen fest? Was hast du zur Verf&uuml;gung &ndash; und wie geht&rsquo;s dir gerade? Daraus entsteht eine Woche, die in deinen Alltag passt &ndash; und die du mit einer Nachricht an deinen Coach jederzeit nachsch&auml;rfen kannst.</p>
-        <ul class="feature-bullets">
-          <li><strong>Feste Tage f&uuml;r feste Sportarten</strong> &ndash; Schwimmen immer donnerstags, der lange Lauf am Sonntag: einmal festgelegt, plant RaceMind jede Woche darum herum.</li>
-          <li><strong>Rolle oder drau&szlig;en, Becken oder Freiwasser &ndash; und das Wetter im Blick</strong> &ndash; Regen oder Sturm und keine Rolle? Dann r&uuml;ckt die Radeinheit m&ouml;glichst auf einen besseren Tag. Und ist der See zu kalt, wartet das Freiwasser.</li>
-          <li><strong>Verletzungen ernst nehmen</strong> &ndash; du sagst, wie es der Wade diese Woche geht, und siehst sofort, was das f&uuml;r den Plan hei&szlig;t: etwa zwei statt drei L&auml;ufe, daf&uuml;r mehr Rad.</li>
-          <li><strong>Dein Zyklus, wenn du willst</strong> &ndash; mit Cycle Tracking siehst du, ob deine Periode in die Woche f&auml;llt, und entscheidest: normal, leichter oder Ruhe. Optional und jederzeit abschaltbar.</li>
-        </ul>
-      </div>
-      <div class="feature-mockup reveal" style="direction: ltr;">
-        <img width="800" height="1636" src="images/app-planer-800.webp" srcset="images/app-planer-600.webp 600w, images/app-planer-800.webp 800w" sizes="300px" loading="lazy" decoding="async" class="mockup-img" alt="Wochenplaner mit Trainingsverf&uuml;gbarkeit, festen Einheiten und Periode diese Woche">
-      </div>
-    </div>
-  </section>
-
-  <!-- ════════════ AUF DER ROLLE ════════════ -->
-  <section class="section" id="trainer">
-    <div class="container grid-2col grid-2col--center">
-      <div class="text-block reveal">
-        <p class="qa-eyebrow"><span class="qa-num">05</span> Und wenn es drau&szlig;en ungem&uuml;tlich wird?</p>
-        <h2>Auf der Rolle, <span class="gradient-text">direkt in RaceMind.</span></h2>
-        <p class="qa-lead">Verbinde deinen Smart-Trainer per Bluetooth und fahr deine geplante Radeinheit mit festen Watt. Du brauchst keine zweite App: Die Einheit aus deinem Plan l&auml;uft direkt auf der Rolle, und die Fahrt landet danach von selbst bei deiner Einheit.</p>
-        <ul class="feature-bullets">
-          <li><strong>Feste Watt, Stufe f&uuml;r Stufe</strong> &ndash; der Trainer stellt die Watt jeder Stufe selbst ein. Du siehst, wie lange sie noch l&auml;uft und was danach kommt.</li>
-          <li><strong>F&uuml;nf Welten</strong> &ndash; Everest, Orbit, Antarktis, Mond oder Marianengraben, in 2D oder 3D, auf Wunsch mit allen, die gerade fahren.</li>
-          <li><strong>Sterne und R&auml;der</strong> &ndash; f&uuml;r saubere Stufen gibt es Sterne, und mit jedem Level schaltest du ein neues Rad frei.</li>
-          <li><strong>Ohne Plan geht es &uuml;ber Freie Fahrt</strong> &ndash; Pulsgurt und Trittfrequenzsensor verbindest du gleich mit. Am Handy oder in Chrome am Laptop.</li>
-        </ul>
-      </div>
-      <div class="feature-mockup reveal">
-        <img width="800" height="1636" src="images/app-rolle-800.webp" srcset="images/app-rolle-600.webp 600w, images/app-rolle-800.webp 800w" sizes="300px" loading="lazy" decoding="async" class="mockup-img" alt="Fahrt auf der Rolle am Everest: 106 Watt bei Ziel 103&nbsp;W, n&auml;chste Stufe 225&nbsp;W, Lena und Tom fahren voraus">
-      </div>
-    </div>
-  </section>
-
-  <!-- ════════════ UND AUSSERDEM ════════════ -->
-  <section class="section section--surface-alt" id="features">
-    <div class="container grid-2col grid-2col--center" style="direction: rtl;">
-      <div class="text-block reveal" style="direction: ltr;">
-        <p class="qa-eyebrow"><span class="qa-num">06</span> Und au&szlig;erdem</p>
-        <h2>Zusammen trainiert <span class="gradient-text">sich's leichter.</span></h2>
-        <p class="qa-lead">RaceMind ist kein Solo-Tool: Jeden Sonntag siehst du den Wochenr&uuml;ckblick deiner Freund:innen als Story &ndash; und sie deinen. Und dar&uuml;ber hinaus steckt in jeder Woche mehr, als ein statischer Plan bietet.</p>
-        <ul class="feature-bullets">
-          <li><strong>Der Wochenr&uuml;ckblick deiner Freund:innen</strong> &ndash; Stunden je Sportart, wie viel vom Plan geschafft ist und die Zielzeit-Prognose.</li>
-          <li><strong>Gemeinsam statt allein</strong> &ndash; du siehst ihre Einheiten und die kommende Woche; tipp auf eine Einheit, bei der du mitmachen willst, und sie bekommen Bescheid.</li>
-          <li><strong>W&ouml;chentlicher Coach Review</strong> &ndash; jeden Sonntag: was lief gut, was muss sich &auml;ndern.</li>
-          <li><strong>Workout Library</strong> &ndash; &uuml;ber 300 Einheiten: Schwimmen, Radfahren, Laufen, Kraft, Mobility.</li>
-        </ul>
-      </div>
-      <div class="feature-mockup reveal" style="direction: ltr;">
-        <img width="800" height="1636" src="images/friend-week-800.webp" srcset="images/friend-week-600.webp 600w, images/friend-week-800.webp 800w" sizes="300px" loading="lazy" decoding="async" class="mockup-img" alt="Freunde-Story: Lenas Wochenr&uuml;ckblick mit 6,1 Stunden, 100&nbsp;% vom Plan erf&uuml;llt und Marathon-Prognose 3:29&nbsp;h">
-      </div>
-    </div>
-  </section>
-
-  <!-- ════════════ FRAGE 4 — WOCHE KIPPT ════════════ -->
-  <section class="section section--core">
-    <div class="container grid-2col grid-2col--reality" style="direction: rtl;">
-      <div class="feature-mockup reveal" style="direction: ltr;">
-        <div class="reality-compact" role="img" aria-label="Beispielwoche: Montag Kind krank, Long Run gestrichen; Dienstag Meeting bis 21 Uhr, Schwellen-Intervalle gestrichen; Mittwoch Migr&auml;ne, Stabi gestrichen &ndash; RaceMind plant die Woche neu.">
-          <div class="rc-list">
-            <div class="rc-row">
-              <span class="rc-day">Mo</span>
-              <div class="rc-content">
-                <span class="rc-reason">Kind krank. Schlafmangel.</span>
-                <span class="rc-session">Long Run &middot; 90&nbsp;min</span>
-              </div>
-            </div>
-            <div class="rc-row">
-              <span class="rc-day">Di</span>
-              <div class="rc-content">
-                <span class="rc-reason">Meeting bis 21 Uhr.</span>
-                <span class="rc-session">Schwellen-Intervalle &middot; 60&nbsp;min</span>
-              </div>
-            </div>
-            <div class="rc-row">
-              <span class="rc-day">Mi</span>
-              <div class="rc-content">
-                <span class="rc-reason">Migr&auml;ne, kein Fokus.</span>
-                <span class="rc-session">Stabi &middot; 30&nbsp;min</span>
-              </div>
-            </div>
-          </div>
-          <p class="rc-note">Das f&uuml;hlt sich schnell nach Hinterherhinken an &ndash; genau hier verlieren viele die Motivation.</p>
-          <div class="rc-divider"></div>
-          <div class="rc-resolution">
-            <span class="rc-resolution-eyebrow">RaceMind</span>
-            <span class="rc-resolution-text">Plant die Woche neu.<br>Du bleibst auf Kurs.</span>
-          </div>
+      <div class="home-stage-grid">
+        <div class="home-stage-steps">
+<article class="home-stage-step" id="q1" data-stage-step>
+            <p class="home-eyebrow"><span class="home-index">01</span> <span>Warum werde ich nicht schneller?</span></p>
+            <h3>&bdquo;Ich trainiere &ndash; aber es geht nicht voran.&ldquo;</h3>
+            <p>Du trainierst regelm&auml;&szlig;ig. Trotzdem stagnieren deine Zeiten. Der h&auml;ufigste Grund: Training ohne klare Struktur &ndash; zu oft mittel-hart, zu selten wirklich locker, zu selten gezielt intensiv. <strong>Das kostet Fortschritt &ndash; oder es endet in einer Verletzung.</strong></p>
+            <ul class="home-points">
+              <li><strong>Periodisierter Plan</strong> &ndash; Wechsel aus Belastung und Erholung, abgestimmt auf deinen Fitnessstand.</li>
+              <li><strong>Klartext nach jeder Einheit</strong> &ndash; was sie gebracht hat, worauf es beim n&auml;chsten Mal ankommt.</li>
+              <li><strong>Du verstehst dein Training</strong> &ndash; physiologische Hintergr&uuml;nde statt blindem Zonen-Abarbeiten.</li>
+              <li><strong>Readiness-Check jeden Morgen</strong> &ndash; &bdquo;Heute kannst du pushen&ldquo; oder &bdquo;Nimm es locker&ldquo;, statt HRV-Charts.</li>
+            </ul>
+            <img width="800" height="1636" src="images/app-analyse-800.webp" srcset="images/app-analyse-600.webp 600w, images/app-analyse-800.webp 800w" sizes="300px" loading="lazy" decoding="async" class="home-stage-image" alt="Trainingsauswertung mit Route, Kennzahlen, Zeit in den HF-Zonen und Coach-Fazit">
+          </article>
+<article class="home-stage-step" id="q2" data-stage-step>
+            <p class="home-eyebrow"><span class="home-index">02</span> <span>Angemeldet ist. Und jetzt?</span></p>
+            <h3>&bdquo;Der Startplatz steht &ndash; der Plan fehlt.&ldquo;</h3>
+            <p>Zwischen Anmeldung und Startlinie liegen viele Wochen &ndash; und noch mehr Fragen. Wie viel Training ist genug? Was ist zu viel? Und ist das Ziel &uuml;berhaupt realistisch?</p>
+            <ul class="home-points">
+              <li><strong>Zielzeit-Prognose ab Tag 1</strong> &ndash; wird jede Woche genauer.</li>
+              <li><strong>Plan passend zu deiner Zeit</strong> &ndash; kein 15-Stunden-Plan, wenn du 7 Stunden hast.</li>
+              <li><strong>Sicher ans Ziel</strong> &ndash; die Engine drosselt bewusst: Schutz vor zu hart und zu viel.</li>
+              <li><strong>Verpflegung trainieren, nicht nur planen</strong> &ndash; nach langen Einheiten tr&auml;gst du ein, was du genommen hast, und dein Kohlenhydrat-Ziel steigt Stufe f&uuml;r Stufe bis zum Rennziel (z.&thinsp;B. 60&nbsp;g/h im Marathon). Am Renntag bekommst du dazu den Pacing- und Verpflegungsplan.</li>
+            </ul>
+            <img width="800" height="1636" src="images/hero-plan-marathon-800.webp" srcset="images/hero-plan-marathon-600.webp 600w, images/hero-plan-marathon-800.webp 800w" sizes="300px" loading="lazy" decoding="async" class="home-stage-image" alt="Trainingsplan mit Phasen und Volumenverlauf">
+          </article>
+<article class="home-stage-step" id="q3" data-stage-step>
+            <p class="home-eyebrow"><span class="home-index">03</span> <span>Ein Coach w&auml;re gut. Aber 200&nbsp;&euro; im Monat?</span></p>
+            <h3>&bdquo;Zwischen PDF-Plan und Premium-Coach.&ldquo;</h3>
+            <p>Ein pers&ouml;nlicher Coach ist f&uuml;r die meisten keine Option &ndash; zu teuer, zu viel Abstimmung. Ein PDF-Plan ist das andere Extrem: g&uuml;nstig, aber niemand, der antwortet. <strong>RaceMind macht professionelle Trainingsplanung zug&auml;nglich &ndash; ab 9,42&nbsp;&euro; im Monat, jederzeit k&uuml;ndbar.</strong></p>
+            <ul class="home-points">
+              <li><strong>Frag, was dich gerade besch&auml;ftigt</strong> &ndash; &bdquo;Am Renntag soll es regnen &ndash; was hei&szlig;t das f&uuml;r mein Pacing?&ldquo; &bdquo;Warum war der lange Lauf so schwer?&ldquo; &bdquo;Wie viele Gels brauche ich?&ldquo;</li>
+              <li><strong>Ein Coach, der antwortet</strong> &ndash; rund um die Uhr, mit deinen Daten und deinem Plan im Kontext.</li>
+              <li><strong>Ein Coach, der handelt</strong> &ndash; &bdquo;Verschieb mein Intervalltraining auf Donnerstag&ldquo; &ndash; erledigt.</li>
+            </ul>
+            <img width="800" height="1636" src="images/app-coach-sick-800.webp" srcset="images/app-coach-sick-600.webp 600w, images/app-coach-sick-800.webp 800w" sizes="300px" loading="lazy" decoding="async" class="home-stage-image" alt="Coach reagiert auf Krankheit und passt den Plan an">
+          </article>
+<article class="home-stage-step" data-stage-step>
+            <p class="home-eyebrow"><span class="home-index">04</span> <span>Wie sieht deine Woche aus?</span></p>
+            <h3>Dein Plan passt sich deiner Woche an &ndash; nicht umgekehrt.</h3>
+            <p>Bevor RaceMind plant, fragt der Wochenplaner kurz nach: Wann hast du Zeit? Welche Einheiten stehen fest? Was hast du zur Verf&uuml;gung &ndash; und wie geht&rsquo;s dir gerade? Daraus entsteht eine Woche, die in deinen Alltag passt &ndash; und die du mit einer Nachricht an deinen Coach jederzeit nachsch&auml;rfen kannst.</p>
+            <ul class="home-points">
+              <li><strong>Feste Tage f&uuml;r feste Sportarten</strong> &ndash; Schwimmen immer donnerstags, der lange Lauf am Sonntag: einmal festgelegt, plant RaceMind jede Woche darum herum.</li>
+              <li><strong>Ausr&uuml;stung und Wetter im Blick</strong> &ndash; Rolle oder drau&szlig;en, Becken oder Freiwasser: Bei Regen oder Sturm ohne Rolle r&uuml;ckt die Radeinheit m&ouml;glichst auf einen besseren Tag, und ist der See zu kalt, wartet das Freiwasser.</li>
+              <li><strong>Verletzungen ernst nehmen</strong> &ndash; du sagst, wie es der Wade diese Woche geht, und siehst sofort, was das f&uuml;r den Plan hei&szlig;t: etwa zwei statt drei L&auml;ufe, daf&uuml;r mehr Rad.</li>
+              <li><strong>Dein Zyklus, wenn du willst</strong> &ndash; mit Cycle Tracking siehst du, ob deine Periode in die Woche f&auml;llt, und entscheidest: normal, leichter oder Ruhe. Jederzeit abschaltbar.</li>
+            </ul>
+            <img width="800" height="1636" src="images/app-planer-800.webp" srcset="images/app-planer-600.webp 600w, images/app-planer-800.webp 800w" sizes="300px" loading="lazy" decoding="async" class="home-stage-image" alt="Wochenplaner mit Trainingsverf&uuml;gbarkeit, festen Einheiten und Periode diese Woche">
+          </article>
+<article class="home-stage-step" id="trainer" data-stage-step>
+            <p class="home-eyebrow"><span class="home-index">05</span> <span>Und wenn es drau&szlig;en ungem&uuml;tlich wird?</span></p>
+            <h3>Auf der Rolle, direkt in RaceMind.</h3>
+            <p>Verbinde deinen Smart-Trainer per Bluetooth und fahr deine geplante Radeinheit mit festen Watt, ohne zweite App. Die Fahrt landet danach von selbst bei deiner Einheit.</p>
+            <ul class="home-points">
+              <li><strong>Feste Watt, Stufe f&uuml;r Stufe</strong> &ndash; der Trainer stellt die Watt jeder Stufe selbst ein. Du siehst, wie lange sie noch l&auml;uft und was danach kommt.</li>
+              <li><strong>F&uuml;nf Welten</strong> &ndash; Everest, Orbit, Antarktis, Mond oder Marianengraben, in 2D oder 3D, auf Wunsch mit allen, die gerade fahren.</li>
+              <li><strong>Sterne und R&auml;der</strong> &ndash; f&uuml;r saubere Stufen gibt es Sterne, und mit jedem Level schaltest du ein neues Rad frei.</li>
+              <li><strong>Ohne Plan geht es &uuml;ber Freie Fahrt</strong> &ndash; Pulsgurt und Trittfrequenzsensor verbindest du gleich mit. Am Handy oder in Chrome am Laptop.</li>
+            </ul>
+            <img width="800" height="1636" src="images/app-rolle-800.webp" srcset="images/app-rolle-600.webp 600w, images/app-rolle-800.webp 800w" sizes="300px" loading="lazy" decoding="async" class="home-stage-image" alt="Fahrt auf der Rolle am Everest: 106 Watt bei Ziel 103&nbsp;W, n&auml;chste Stufe 225&nbsp;W, Lena und Tom fahren voraus">
+          </article>
+<article class="home-stage-step" id="features" data-stage-step>
+            <p class="home-eyebrow"><span class="home-index">06</span> <span>Und au&szlig;erdem</span></p>
+            <h3>Zusammen trainiert sich's leichter.</h3>
+            <p>RaceMind ist kein Solo-Tool: Jeden Sonntag siehst du den Wochenr&uuml;ckblick deiner Freund:innen als Story &ndash; und sie deinen. Und in jeder Woche steckt mehr, als ein statischer Plan bietet.</p>
+            <ul class="home-points">
+              <li><strong>Der Wochenr&uuml;ckblick deiner Freund:innen</strong> &ndash; Stunden je Sportart, wie viel vom Plan geschafft ist und die Zielzeit-Prognose.</li>
+              <li><strong>Gemeinsam statt allein</strong> &ndash; du siehst ihre Einheiten und die kommende Woche; tipp auf eine Einheit, bei der du mitmachen willst, und sie bekommen Bescheid.</li>
+              <li><strong>W&ouml;chentlicher Coach Review</strong> &ndash; jeden Sonntag: was lief gut, was muss sich &auml;ndern.</li>
+              <li><strong>Workout Library</strong> &ndash; &uuml;ber 300 Einheiten: Schwimmen, Radfahren, Laufen, Kraft, Mobility.</li>
+            </ul>
+            <img width="800" height="1636" src="images/friend-week-800.webp" srcset="images/friend-week-600.webp 600w, images/friend-week-800.webp 800w" sizes="300px" loading="lazy" decoding="async" class="home-stage-image" alt="Freunde-Story: Lenas Wochenr&uuml;ckblick mit 6,1 Stunden, 100&nbsp;% vom Plan erf&uuml;llt und Marathon-Prognose 3:29&nbsp;h">
+          </article>
+        </div>
+        <div class="home-stage-device" aria-hidden="true" hidden>
+          <div class="home-stage-screens" data-stage-screens></div>
+          <div class="home-stage-caption"><span>App-Ansicht</span><span class="home-index" data-stage-count>01 / 06</span></div>
         </div>
       </div>
-      <div class="text-block reveal" style="direction: ltr;">
-        <p class="qa-eyebrow"><span class="qa-num">07</span> Und wenn eine Woche auseinanderf&auml;llt?</p>
-        <h2>Dein Leben verl&auml;uft nicht linear &ndash; <span class="gradient-text">warum sollte es dein Training?</span></h2>
-        <p class="text-lead">RaceMind plant deine Woche neu &ndash; auf die Zeit, die du <em>jetzt</em> hast. Der Coach erkl&auml;rt, was bleibt, was wegf&auml;llt und warum das okay ist. Der Ausl&ouml;ser ist austauschbar: Deadline, schlechter Schlaf, Erk&auml;ltung &ndash; oder deine Periode. Alles davon ist normal.</p>
-        <ul class="core-points">
+    </div>
+  </section>
+
+  <section class="section home-week" aria-labelledby="home-week-title">
+    <div class="container home-week-grid">
+<div class="home-week-copy">
+        <p class="home-eyebrow"><span class="home-index">07</span> <span>Und wenn eine Woche auseinanderf&auml;llt?</span></p>
+        <h2 class="section-title" id="home-week-title">Dein Leben verl&auml;uft nicht linear &ndash; warum sollte es dein Training?</h2>
+        <p>RaceMind plant deine Woche neu &ndash; auf die Zeit, die du <em>jetzt</em> hast. Der Coach erkl&auml;rt, was bleibt, was wegf&auml;llt und warum das okay ist. Der Ausl&ouml;ser ist austauschbar: Deadline, schlechter Schlaf, Erk&auml;ltung &ndash; oder deine Periode. Alles davon ist normal.</p>
+        <ul class="home-points">
           <li><strong>Gemacht f&uuml;r Wochen, die nicht nach Plan laufen.</strong> RaceMind bringt deinen Trainingskalender wieder in Ordnung &ndash; ohne Neuplanen, ohne Nachholen.</li>
           <li><strong>Weitermachen statt hinwerfen.</strong> Du trainierst weiter &ndash; ohne schlechtes Gewissen und ohne Chaos im Kopf.</li>
           <li><strong>Zur&uuml;ck nach Krankheit oder Verletzung.</strong> Progressiver Weg zur&uuml;ck statt Neustart &ndash; konservativ genug, um R&uuml;ckf&auml;lle zu vermeiden.</li>
         </ul>
+      </div>
+      <div class="week-scene" data-week-scene>
+        <div class="week-visual" role="img" aria-label="Beispielwoche: Geplant sind ein langer Lauf von 90 Minuten am Montag, 60 Minuten Schwelle am Dienstag, 30 Minuten Stabi am Mittwoch, Ruhe am Donnerstag, ein lockerer Lauf von 40 Minuten am Freitag, zwei Stunden Rad am Samstag und Ruhe am Sonntag. Montag f&auml;llt wegen eines kranken Kindes und Schlafmangel aus, Dienstag wegen eines Meetings bis 21 Uhr und Mittwoch wegen Migr&auml;ne. Das f&uuml;hlt sich schnell nach Hinterherhinken an &ndash; genau hier verlieren viele die Motivation. RaceMind plant die Woche neu: Der lockere Lauf r&uuml;ckt auf Donnerstag, Freitag wird zum Ruhetag und die Radausfahrt bleibt am Samstag. Der lange Lauf bekommt am Sonntag einen neuen Platz und dauert 75 Minuten. Schwelle und Stabi entfallen. Du bleibst auf Kurs.">
+          <p class="home-kicker week-label">Beispielwoche</p>
+          <ol class="week-days">
+            <li class="week-day"><span>Mo</span><span class="week-session week-missed"><span>Long Run</span><small>90&prime;</small></span></li>
+            <li class="week-day"><span>Di</span><span class="week-session week-missed"><span>Schw.</span><small>60&prime;</small></span></li>
+            <li class="week-day"><span>Mi</span><span class="week-session week-missed"><span>Stabi</span><small>30&prime;</small></span></li>
+            <li class="week-day"><span>Do</span><span class="week-session week-adjusted"><span>Locker</span><small>40&prime;</small></span></li>
+            <li class="week-day"><span>Fr</span><span class="week-session week-rest week-adjusted">Ruhe</span></li>
+            <li class="week-day"><span>Sa</span><span class="week-session"><span>Rad</span><small>2&nbsp;h</small></span></li>
+            <li class="week-day"><span>So</span><span class="week-session week-rest" hidden>Ruhe</span><span class="week-session week-adjusted"><span>Long Run</span><small>75&prime;</small></span></li>
+          </ol>
+          <ul class="week-events">
+            <li><span class="home-index">Mo</span><span>Kind krank. Schlafmangel.<small>Long Run &middot; 90&nbsp;min</small></span></li>
+            <li><span class="home-index">Di</span><span>Meeting bis 21 Uhr.<small>Schwellen-Intervalle &middot; 60&nbsp;min</small></span></li>
+            <li><span class="home-index">Mi</span><span>Migr&auml;ne, kein Fokus.<small>Stabi &middot; 30&nbsp;min</small></span></li>
+          </ul>
+          <p class="week-note">Das f&uuml;hlt sich schnell nach Hinterherhinken an &ndash; genau hier verlieren viele die Motivation.</p>
+          <p class="week-result"><strong>RaceMind plant die Woche neu.</strong> Der lange Lauf bekommt einen neuen Platz, Schwelle und Stabi entfallen. Du bleibst auf Kurs.</p>
+        </div>
+        <button class="btn btn-secondary week-replay" type="button" data-week-replay hidden>Woche erneut abspielen</button>
       </div>
     </div>
   </section>
@@ -288,52 +243,34 @@
   <!-- ════════════ GERÄTE & DESIGN ════════════ -->
   <section class="section section--devices section--surface-alt" id="devices">
     <div class="container">
-      <div class="devices-head text-block reveal">
-        <p class="qa-eyebrow"><span class="qa-num">08</span> Handy, Laptop, hell oder dunkel?</p>
-        <h2>Ein Plan. <span class="gradient-text">&Uuml;berall, wo du ihn brauchst.</span></h2>
-        <p class="qa-lead">Morgens kurz am Handy schauen, was heute dran ist, abends am Laptop in Ruhe die Woche planen. Ein Konto, &uuml;berall derselbe Plan.</p>
+<div class="home-section-head home-devices-copy">
+        <p class="home-eyebrow"><span class="home-index">08</span> <span>Handy, Laptop, hell oder dunkel?</span></p>
+        <h2 class="section-title">Ein Plan. &Uuml;berall, wo du ihn brauchst.</h2>
+        <p>Morgens kurz am Handy schauen, was heute dran ist, abends am Laptop in Ruhe die Woche planen. Ein Konto, &uuml;berall derselbe Plan.</p>
       </div>
-      <div class="devices-stage reveal">
+      <div class="devices-stage">
         <div class="theme-switch" role="group" aria-label="Design">
           <button type="button" class="is-active" data-theme-pick="dark" aria-pressed="true">Dunkel</button>
           <button type="button" data-theme-pick="light" aria-pressed="false">Hell</button>
         </div>
         <div class="devices-shots">
           <div class="devices-browser">
-            <img src="images/devices-browser-dark.webp" class="is-active" data-theme-shot="dark" loading="lazy" alt="RaceMind im Browser, dunkel: Wochenplan als Raster aller Tage mit Wochenfortschritt und Readiness">
-            <img src="images/devices-browser-light.webp" data-theme-shot="light" loading="lazy" aria-hidden="true" alt="RaceMind im Browser, hell: Wochenplan als Raster aller Tage mit Wochenfortschritt und Readiness">
+            <img width="1600" height="900" src="images/devices-browser-dark.webp" class="is-active" data-theme-shot="dark" loading="lazy" alt="RaceMind im Browser, dunkel: Wochenplan als Raster aller Tage mit Wochenfortschritt und Readiness">
+            <img width="1600" height="900" src="images/devices-browser-light.webp" data-theme-shot="light" loading="lazy" aria-hidden="true" alt="RaceMind im Browser, hell: Wochenplan als Raster aller Tage mit Wochenfortschritt und Readiness">
           </div>
           <div class="devices-phone">
-            <img src="images/devices-phone-dark.webp" class="is-active" data-theme-shot="dark" loading="lazy" alt="RaceMind am Handy, dunkel: Startseite mit Rennen, Wochenfortschritt und den Einheiten der Woche">
-            <img src="images/devices-phone-light.webp" data-theme-shot="light" loading="lazy" aria-hidden="true" alt="RaceMind am Handy, hell: Startseite mit Rennen, Wochenfortschritt und den Einheiten der Woche">
+            <img width="700" height="1432" src="images/devices-phone-dark.webp" class="is-active" data-theme-shot="dark" loading="lazy" alt="RaceMind am Handy, dunkel: Startseite mit Rennen, Wochenfortschritt und den Einheiten der Woche">
+            <img width="700" height="1432" src="images/devices-phone-light.webp" data-theme-shot="light" loading="lazy" aria-hidden="true" alt="RaceMind am Handy, hell: Startseite mit Rennen, Wochenfortschritt und den Einheiten der Woche">
           </div>
         </div>
       </div>
-      <ul class="devices-tiles reveal">
-        <li>
-          <span class="compare-card-icon compare-card-icon--primary"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 3a9 9 0 0 0 0 18z" fill="currentColor"/></svg></span>
-          <div><strong>Dunkel oder hell</strong><span>Du w&auml;hlst das Design, das dir liegt.</span></div>
-        </li>
-        <li>
-          <span class="compare-card-icon compare-card-icon--primary"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="7" y="2" width="10" height="20" rx="2"/><path d="M11 18h2"/></svg></span>
-          <div><strong>iPhone &amp; Android</strong><span>App Store und Google Play.</span></div>
-        </li>
-        <li>
-          <span class="compare-card-icon compare-card-icon--primary"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M2 20h20"/></svg></span>
-          <div><strong>Im Browser</strong><span>Am Laptop oder iPad, mit deinem Konto aus der App oder einem neuen. Die Woche erscheint als Raster, Einheiten verschiebst du mit der Maus, und der Coach sitzt in der Seitenleiste.</span></div>
-        </li>
-        <li>
-          <span class="compare-card-icon compare-card-icon--primary"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M16 3v4M8 3v4M3 10h18"/></svg></span>
-          <div><strong>Plan im Kalender</strong><span>Einheiten und Rennen als Abo in Apple, Google oder Outlook.</span></div>
-        </li>
-        <li>
-          <span class="compare-card-icon compare-card-icon--primary"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="18" height="7" rx="1.5"/></svg></span>
-          <div><strong>Widgets</strong><span>Der heutige Tag und die Woche auf dem iPhone-Homescreen.</span></div>
-        </li>
-        <li>
-          <span class="compare-card-icon compare-card-icon--primary"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="6" width="12" height="12" rx="3"/><path d="M9 6l1-4h4l1 4M9 18l1 4h4l1-4"/></svg></span>
-          <div><strong>An die Uhr</strong><span>Workouts auf die Garmin-Uhr, Radeinheiten nach ROUVY, Zwift und MyWhoosh.</span></div>
-        </li>
+      <ul class="devices-tiles">
+        <li><div><strong>Dunkel oder hell</strong><span>Du w&auml;hlst das Design, das dir liegt.</span></div></li>
+        <li><div><strong>iPhone &amp; Android</strong><span>App Store und Google Play.</span></div></li>
+        <li><div><strong>Im Browser</strong><span>Am Laptop oder iPad, mit deinem Konto aus der App oder einem neuen. Die Woche als Raster, Einheiten verschiebst du mit der Maus, der Coach sitzt in der Seitenleiste.</span></div></li>
+        <li><div><strong>Plan im Kalender</strong><span>Einheiten und Rennen als Abo in Apple, Google oder Outlook.</span></div></li>
+        <li><div><strong>Widgets</strong><span>Der heutige Tag und die Woche auf dem iPhone-Homescreen.</span></div></li>
+        <li><div><strong>An die Uhr</strong><span>Workouts auf die Garmin-Uhr, Radeinheiten nach ROUVY, Zwift und MyWhoosh.</span></div></li>
       </ul>
     </div>
   </section>
@@ -341,15 +278,21 @@
   <!-- ════════════ TESTIMONIALS ════════════ -->
   <section class="section section--testimonials" id="testimonials">
     <div class="container">
-      <h2 class="section-title reveal">Was Nutzer in den Stores schreiben</h2>
-      <p class="section-subtitle reveal">Ein Auszug aus den Bewertungen im App&nbsp;Store &amp; Google&nbsp;Play</p>
-      <div class="reviews-score reveal">
+      <div class="home-section-head">
+        <p class="home-kicker">Erfahrungen</p>
+        <h2 class="section-title">Was in den Stores steht.</h2>
+      </div>
+      <div class="reviews-score">
         <span class="reviews-score-stars" aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
         <span class="reviews-score-value">5,0</span>
         <span class="reviews-score-meta">von 5 Sternen &middot; 111 Bewertungen</span>
       </div>
+      <figure class="home-quote">
+        <blockquote>&bdquo;Ich hab nicht 15 Stunden pro Woche. Ich hab Kinder, Job, Beziehung. Will trotzdem beim Ironman am Start stehen.&ldquo;</blockquote>
+        <figcaption>Paprika Chips &middot; Google Play</figcaption>
+      </figure>
     </div>
-    <div class="reviews-marquee reveal">
+    <div class="reviews-marquee container" tabindex="0" role="region" aria-label="Weitere Bewertungen aus dem App Store und von Google Play">
       <div class="reviews-track">
         <div class="reviews-set">
           <figure class="review-card">
@@ -359,7 +302,7 @@
             </div>
             <h3 class="review-title">Klasse App</h3>
             <p class="review-text">Sehr gute und &uuml;bersichtliche App. Hat mir sehr geholfen, mehr Struktur in mein Training zu bekommen.</p>
-            <figcaption class="review-meta"><span class="review-avatar">T</span><span class="review-meta-text"><strong>trigirl1846</strong><span>24. September</span></span></figcaption>
+            <figcaption class="review-meta"><span class="review-meta-text"><strong>trigirl1846</strong><span>24. September</span></span></figcaption>
           </figure>
           <figure class="review-card">
             <div class="review-card-top">
@@ -368,7 +311,7 @@
             </div>
             <h3 class="review-title">Super Triathlon App</h3>
             <p class="review-text">Die App ist super. Ich habe viele andere Apps und M&ouml;glichkeiten getestet. F&uuml;r mich mit wechselnden Dienstzeiten optimal.</p>
-            <figcaption class="review-meta"><span class="review-avatar">A</span><span class="review-meta-text"><strong>araynec</strong><span>22. September</span></span></figcaption>
+            <figcaption class="review-meta"><span class="review-meta-text"><strong>araynec</strong><span>22. September</span></span></figcaption>
           </figure>
           <figure class="review-card">
             <div class="review-card-top">
@@ -377,7 +320,7 @@
             </div>
             <h3 class="review-title">Geniale App f&uuml;r Jedermann</h3>
             <p class="review-text">Diese App hilft Triathleten, die nicht durch das Dickicht der Zahlen durchsteigen, aber trotzdem zielgerichtet trainieren wollen. Ich bin pers&ouml;nlich sehr begeistert, obwohl ich schon &uuml;ber 10 Jahre Erfahrung habe. Trainingsplanung, Auswertung, Renn-Strategie. Alles wirkt solide und gut durchdacht. Der Support ist direkt und sehr freundlich. F&uuml;r den Preis gibt es derzeit nichts Besseres auf dem deutschen Markt.</p>
-            <figcaption class="review-meta"><span class="review-avatar">T</span><span class="review-meta-text"><strong>Toe051123</strong><span>12. September</span></span></figcaption>
+            <figcaption class="review-meta"><span class="review-meta-text"><strong>Toe051123</strong><span>12. September</span></span></figcaption>
           </figure>
           <figure class="review-card">
             <div class="review-card-top">
@@ -386,7 +329,7 @@
             </div>
             <h3 class="review-title">Super App</h3>
             <p class="review-text">Trainingsplanung mit KI-Unterst&uuml;tzung. Gebe selten Geld f&uuml;r Apps aus, jedoch f&uuml;r diese App lohnt es sich. St&auml;ndig neue Features, Bugs werden schnell behoben. Bietet deutlich Mehrwert gegen&uuml;ber dem manuellen Import der Trainings in KI-Chatmodelle. Weiter so!</p>
-            <figcaption class="review-meta"><span class="review-avatar">R</span><span class="review-meta-text"><strong>Rostbratwrst</strong><span>11. September</span></span></figcaption>
+            <figcaption class="review-meta"><span class="review-meta-text"><strong>Rostbratwrst</strong><span>11. September</span></span></figcaption>
           </figure>
           <figure class="review-card">
             <div class="review-card-top">
@@ -395,7 +338,7 @@
             </div>
             <h3 class="review-title">Lebensnahe TrainingsApp</h3>
             <p class="review-text">Super App, die sich dem Leben anpasst. Coach Kona wird zur besten Freundin und hat auf jede Frage eine gute Antwort. Ich liebe die Flexibilit&auml;t trotz Trainingsplan!</p>
-            <figcaption class="review-meta"><span class="review-avatar">N</span><span class="review-meta-text"><strong>nze nze</strong><span>7. September</span></span></figcaption>
+            <figcaption class="review-meta"><span class="review-meta-text"><strong>nze nze</strong><span>7. September</span></span></figcaption>
           </figure>
           <figure class="review-card">
             <div class="review-card-top">
@@ -403,7 +346,7 @@
               <span class="review-source"><svg class="review-source-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M5 3l14 9-14 9V3z"/></svg>Google Play</span>
             </div>
             <p class="review-text">Finde die App super bisher. Ich hab nicht 15 Stunden pro Woche. Ich hab Kinder, Job, Beziehung. Will trotzdem beim Ironman am Start stehen und deswegen so wenig Zeit wie m&ouml;glich in Trainingsplanung oder dergleichen verbringen &ndash; gerade hier nimmt die App quasi alles ab.</p>
-            <figcaption class="review-meta"><span class="review-avatar">P</span><span class="review-meta-text"><strong>Paprika Chips</strong><span>27. Juni</span></span></figcaption>
+            <figcaption class="review-meta"><span class="review-meta-text"><strong>Paprika Chips</strong><span>27. Juni</span></span></figcaption>
           </figure>
           <figure class="review-card">
             <div class="review-card-top">
@@ -412,7 +355,7 @@
             </div>
             <h3 class="review-title">Endlich ein Plan, der zu meinem Leben als Mama passt!</h3>
             <p class="review-text">Dank RaceMind habe ich meinen Halbmarathon in einer neuen Bestzeit gefinisht, die ich mir selbst nie zugetraut h&auml;tte! Mit zwei Kleinkindern ist mein Alltag oft chaotisch, aber die Flexibilit&auml;t der App ist Gold wert. Besonders genial: Die Anpassung an den Zyklus. Da ich stark unter PMS leide, war es eine totale Entlastung, dass das Training in dieser Zeit R&uuml;cksicht auf meine Verfassung nimmt.</p>
-            <figcaption class="review-meta"><span class="review-avatar">P</span><span class="review-meta-text"><strong>pawa1977</strong><span>6. Mai</span></span></figcaption>
+            <figcaption class="review-meta"><span class="review-meta-text"><strong>pawa1977</strong><span>6. Mai</span></span></figcaption>
           </figure>
           <figure class="review-card">
             <div class="review-card-top">
@@ -420,7 +363,7 @@
               <span class="review-source"><svg class="review-source-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M5 3l14 9-14 9V3z"/></svg>Google&nbsp;Play</span>
             </div>
             <p class="review-text">Ich bin sehr zufrieden mit der App. Sie nutzt alle Daten von Garmin, auch Schlaf und Erholung, und passt das Training dementsprechend an. Auch f&uuml;r Schichtdienstler perfekt: Ich gebe einmal in der Woche meine Arbeitszeiten und Verf&uuml;gbarkeit durch, und mein Plan wird perfekt darauf abgestimmt.</p>
-            <figcaption class="review-meta"><span class="review-avatar">T</span><span class="review-meta-text"><strong>Thomas L.</strong><span>1. August</span></span></figcaption>
+            <figcaption class="review-meta"><span class="review-meta-text"><strong>Thomas L.</strong><span>1. August</span></span></figcaption>
           </figure>
           <figure class="review-card">
             <div class="review-card-top">
@@ -429,7 +372,7 @@
             </div>
             <h3 class="review-title">Unfassbares Potenzial</h3>
             <p class="review-text">Die App ist sehr intuitiv und entwickelt sich Tag f&uuml;r Tag weiter. Als Kunde kann man mitgestalten, und W&uuml;nsche werden &uuml;bernommen. Perfekt f&uuml;r jede Art von Wettkampfvorbereitung.</p>
-            <figcaption class="review-meta"><span class="review-avatar">R</span><span class="review-meta-text"><strong>RomanBa99</strong><span>27. August</span></span></figcaption>
+            <figcaption class="review-meta"><span class="review-meta-text"><strong>RomanBa99</strong><span>27. August</span></span></figcaption>
           </figure>
           <figure class="review-card">
             <div class="review-card-top">
@@ -437,7 +380,7 @@
               <span class="review-source"><svg class="review-source-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M5 3l14 9-14 9V3z"/></svg>Google&nbsp;Play</span>
             </div>
             <p class="review-text">Zweite Mitteldistanz, erste mit RaceMind. Ich muss nicht mehr &uuml;berlegen, ob ich auf Kurs bin &ndash; die App rechnet das mit. Die Pacing-Strategie f&uuml;rs Rennen sa&szlig;: 11 Minuten schneller gefinisht als prognostiziert.</p>
-            <figcaption class="review-meta"><span class="review-avatar">D</span><span class="review-meta-text"><strong>David</strong><span>3. Mai</span></span></figcaption>
+            <figcaption class="review-meta"><span class="review-meta-text"><strong>David</strong><span>3. Mai</span></span></figcaption>
           </figure>
           <figure class="review-card">
             <div class="review-card-top">
@@ -446,7 +389,7 @@
             </div>
             <h3 class="review-title">Super Hilfe, um Struktur ins Training zu bekommen</h3>
             <p class="review-text">Ich trainiere neben Job und Familie und brauche vor allem Struktur. Die App nimmt mir das ab, danke.</p>
-            <figcaption class="review-meta"><span class="review-avatar">J</span><span class="review-meta-text"><strong>JaP1091</strong><span>7. Juli</span></span></figcaption>
+            <figcaption class="review-meta"><span class="review-meta-text"><strong>JaP1091</strong><span>7. Juli</span></span></figcaption>
           </figure>
           <figure class="review-card">
             <div class="review-card-top">
@@ -454,7 +397,7 @@
               <span class="review-source"><svg class="review-source-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M5 3l14 9-14 9V3z"/></svg>Google&nbsp;Play</span>
             </div>
             <p class="review-text">Super App. War eine Woche krank. Die App hat pausiert und danach schrittweise wieder hochgefahren. Kein &bdquo;jetzt musst du nachholen&ldquo;. Das ist viel wert, wenn man nebenbei einen Vollzeitjob hat.</p>
-            <figcaption class="review-meta"><span class="review-avatar">S</span><span class="review-meta-text"><strong>Simon</strong><span>17. Juni</span></span></figcaption>
+            <figcaption class="review-meta"><span class="review-meta-text"><strong>Simon</strong><span>17. Juni</span></span></figcaption>
           </figure>
           <figure class="review-card">
             <div class="review-card-top">
@@ -463,7 +406,7 @@
             </div>
             <h3 class="review-title">Starke Interaktion und Personalisierung der Trainingspl&auml;ne</h3>
             <p class="review-text">Die Interaktion mit dem virtuellen Coach gef&auml;llt mir sehr gut. Die Personalisierung und Anpassung meiner Trainingspl&auml;ne ist sehr einfach und intuitiv. Au&szlig;erdem funktioniert die Verbindung zu meiner Garmin sehr gut und macht die Nutzung von RaceMind sehr effizient.</p>
-            <figcaption class="review-meta"><span class="review-avatar">P</span><span class="review-meta-text"><strong>PatrickG&ouml;teborg</strong><span>9. Mai</span></span></figcaption>
+            <figcaption class="review-meta"><span class="review-meta-text"><strong>PatrickG&ouml;teborg</strong><span>9. Mai</span></span></figcaption>
           </figure>
           <figure class="review-card">
             <div class="review-card-top">
@@ -471,7 +414,7 @@
               <span class="review-source"><svg class="review-source-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M5 3l14 9-14 9V3z"/></svg>Google Play</span>
             </div>
             <p class="review-text">Tolle App, die den pers&ouml;nlichen Coach ersetzt und mit der sich realistisch und gezielt auf eine Wunschzeit trainieren l&auml;sst. Sub-3 Marathon, ich komme. Toll ist auch die Workout-Bibliothek, und der Roast-me-Coachmodus deckt gnadenlos die Unstimmigkeiten im Training auf.</p>
-            <figcaption class="review-meta"><span class="review-avatar">T</span><span class="review-meta-text"><strong>Tom R.</strong><span>3. Mai</span></span></figcaption>
+            <figcaption class="review-meta"><span class="review-meta-text"><strong>Tom R.</strong><span>3. Mai</span></span></figcaption>
           </figure>
           <figure class="review-card">
             <div class="review-card-top">
@@ -480,7 +423,7 @@
             </div>
             <h3 class="review-title">Gef&auml;llt mir richtig gut</h3>
             <p class="review-text">Keine App, die dauernd schreit, dass man alles optimieren muss. Eher ruhig und klar. Genau das brauche ich beim Training neben Job und Familie.</p>
-            <figcaption class="review-meta"><span class="review-avatar">M</span><span class="review-meta-text"><strong>Mirihome</strong><span>17. Mai</span></span></figcaption>
+            <figcaption class="review-meta"><span class="review-meta-text"><strong>Mirihome</strong><span>17. Mai</span></span></figcaption>
           </figure>
           <figure class="review-card">
             <div class="review-card-top">
@@ -488,7 +431,7 @@
               <span class="review-source"><svg class="review-source-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M5 3l14 9-14 9V3z"/></svg>Google&nbsp;Play</span>
             </div>
             <p class="review-text">Die App ist noch recht neu auf dem Markt, aber trotzdem richtig gut. Auf W&uuml;nsche wird eingegangen, um die App besser zu machen, und der Support ist bemerkenswert. Der KI-Coach passt das Training wirklich immer an &ndash; auch wenn mal eine ungeplante Einheit dazwischenkommt. Ich kann die App nur empfehlen!</p>
-            <figcaption class="review-meta"><span class="review-avatar">E</span><span class="review-meta-text"><strong>Enrico R.</strong><span>5. September</span></span></figcaption>
+            <figcaption class="review-meta"><span class="review-meta-text"><strong>Enrico R.</strong><span>5. September</span></span></figcaption>
           </figure>
           <figure class="review-card">
             <div class="review-card-top">
@@ -497,7 +440,7 @@
             </div>
             <h3 class="review-title">Sehr happy!</h3>
             <p class="review-text">Sehr zufrieden und innovativer Ansatz. Ich konnte sie noch nicht auf Wettkampf testen, aber der bisherige Eindruck nach drei Monaten Nutzung ist sehr gut. Eine App, die Sportler wirklich versteht. Und besser ist als alles, was ich bisher an Lauf-Apps getestet habe.</p>
-            <figcaption class="review-meta"><span class="review-avatar">M</span><span class="review-meta-text"><strong>MMausKinNRW</strong><span>22. Juni</span></span></figcaption>
+            <figcaption class="review-meta"><span class="review-meta-text"><strong>MMausKinNRW</strong><span>22. Juni</span></span></figcaption>
           </figure>
           <figure class="review-card">
             <div class="review-card-top">
@@ -505,7 +448,7 @@
               <span class="review-source"><svg class="review-source-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M5 3l14 9-14 9V3z"/></svg>Google&nbsp;Play</span>
             </div>
             <p class="review-text">Beta-Tester seit der ersten Stunde, und es ist beeindruckend, wie sich die App weiterentwickelt hat. Hat mich super auf meinen ersten 70.3 vorbereitet &ndash; am Ende habe ich mein Ziel von unter 5 Stunden erreicht. Sehr einfache Bedienung, und die Chat-Integration ist sehr gelungen.</p>
-            <figcaption class="review-meta"><span class="review-avatar">B</span><span class="review-meta-text"><strong>Bruce H.</strong><span>23. April</span></span></figcaption>
+            <figcaption class="review-meta"><span class="review-meta-text"><strong>Bruce H.</strong><span>23. April</span></span></figcaption>
           </figure>
           <figure class="review-card">
             <div class="review-card-top">
@@ -514,7 +457,7 @@
             </div>
             <h3 class="review-title">Super Kontext</h3>
             <p class="review-text">Frage abends mal &bdquo;warum morgen Intervalle?&ldquo; und bekomme eine Antwort, die meinen Plan kennt. Nicht generisch, sondern auf mein Training bezogen.</p>
-            <figcaption class="review-meta"><span class="review-avatar">A</span><span class="review-meta-text"><strong>Asa14</strong><span>10. Mai</span></span></figcaption>
+            <figcaption class="review-meta"><span class="review-meta-text"><strong>Asa14</strong><span>10. Mai</span></span></figcaption>
           </figure>
           <figure class="review-card">
             <div class="review-card-top">
@@ -522,7 +465,7 @@
               <span class="review-source"><svg class="review-source-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M5 3l14 9-14 9V3z"/></svg>Google Play</span>
             </div>
             <p class="review-text">Ich bereite mich gerade auf meine erste Mitteldistanz vor und kann mich dabei sehr gut auf die App verlassen. Sie funktioniert reibungslos und gibt mir wissenschaftlich fundierte Pl&auml;ne an die Hand, die sich dann automatisch meiner Woche und Freizeit anpassen. So kann ich meinen Fokus voll und ganz auf mein Training legen und mir viel Zeit sparen.</p>
-            <figcaption class="review-meta"><span class="review-avatar">E</span><span class="review-meta-text"><strong>Erol C.</strong><span>21. Mai</span></span></figcaption>
+            <figcaption class="review-meta"><span class="review-meta-text"><strong>Erol C.</strong><span>21. Mai</span></span></figcaption>
           </figure>
           <figure class="review-card">
             <div class="review-card-top">
@@ -531,7 +474,7 @@
             </div>
             <h3 class="review-title">Companion zum Triathlon</h3>
             <p class="review-text">Tolle App zur Vorbereitung auf meinen Triathlon. Gerade das dynamische Anpassen des Plans gef&auml;llt mir gut, wof&uuml;r sich das Abo definitiv lohnt: Ich kann flexibel sein, und mein Trainingsplan wird perfekt auf mich angepasst.</p>
-            <figcaption class="review-meta"><span class="review-avatar">F</span><span class="review-meta-text"><strong>FloS_96</strong><span>1. Mai</span></span></figcaption>
+            <figcaption class="review-meta"><span class="review-meta-text"><strong>FloS_96</strong><span>1. Mai</span></span></figcaption>
           </figure>
           <figure class="review-card">
             <div class="review-card-top">
@@ -539,7 +482,7 @@
               <span class="review-source"><svg class="review-source-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M5 3l14 9-14 9V3z"/></svg>Google&nbsp;Play</span>
             </div>
             <p class="review-text">Ich habe viele KI-basierte Coaches genutzt. Die meisten folgen festen Trainingsmustern. RaceMind ist die anpassungsf&auml;higste und bequemste App, die ich verwende.</p>
-            <figcaption class="review-meta"><span class="review-avatar">D</span><span class="review-meta-text"><strong>Dimitris A.</strong><span>3. August</span></span></figcaption>
+            <figcaption class="review-meta"><span class="review-meta-text"><strong>Dimitris A.</strong><span>3. August</span></span></figcaption>
           </figure>
           <figure class="review-card">
             <div class="review-card-top">
@@ -547,341 +490,96 @@
               <span class="review-source"><svg class="review-source-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M5 3l14 9-14 9V3z"/></svg>Google Play</span>
             </div>
             <p class="review-text">Bin vor Jahren mal einen Halbmarathon gelaufen und hab es danach nie wieder geschafft, einen Trainingsplan durchzuziehen. Habe es dann mit der App nochmal probiert und war positiv &uuml;berrascht, wie einfach und intuitiv alles funktioniert &ndash; die App ist echt eine super Unterst&uuml;tzung, um im Alltag dranzubleiben.</p>
-            <figcaption class="review-meta"><span class="review-avatar">R</span><span class="review-meta-text"><strong>Ronja S.</strong><span>4. Mai</span></span></figcaption>
-          </figure>
-        </div>
-        <div class="reviews-set" aria-hidden="true">
-          <figure class="review-card">
-            <div class="review-card-top">
-              <span class="review-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
-              <span class="review-source"><svg class="review-source-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.3 12.9c0-2.1 1.7-3.1 1.8-3.2-1-1.4-2.5-1.6-3-1.7-1.3-.1-2.5.8-3.1.8s-1.6-.8-2.7-.7c-1.4 0-2.7.8-3.4 2-1.4 2.5-.4 6.2 1 8.2.7 1 1.5 2.1 2.6 2.1 1 0 1.4-.7 2.7-.7s1.6.7 2.7.6c1.1 0 1.8-1 2.5-2 .8-1.1 1.1-2.2 1.1-2.3-.1 0-2.1-.8-2.1-3.2zM14.3 6.5c.6-.7 1-1.7.9-2.7-.8 0-1.9.6-2.5 1.3-.5.6-1 1.6-.9 2.6.9.1 1.8-.5 2.5-1.2z"/></svg>App&nbsp;Store</span>
-            </div>
-            <h3 class="review-title">Klasse App</h3>
-            <p class="review-text">Sehr gute und &uuml;bersichtliche App. Hat mir sehr geholfen, mehr Struktur in mein Training zu bekommen.</p>
-            <figcaption class="review-meta"><span class="review-avatar">T</span><span class="review-meta-text"><strong>trigirl1846</strong><span>24. September</span></span></figcaption>
-          </figure>
-          <figure class="review-card">
-            <div class="review-card-top">
-              <span class="review-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
-              <span class="review-source"><svg class="review-source-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.3 12.9c0-2.1 1.7-3.1 1.8-3.2-1-1.4-2.5-1.6-3-1.7-1.3-.1-2.5.8-3.1.8s-1.6-.8-2.7-.7c-1.4 0-2.7.8-3.4 2-1.4 2.5-.4 6.2 1 8.2.7 1 1.5 2.1 2.6 2.1 1 0 1.4-.7 2.7-.7s1.6.7 2.7.6c1.1 0 1.8-1 2.5-2 .8-1.1 1.1-2.2 1.1-2.3-.1 0-2.1-.8-2.1-3.2zM14.3 6.5c.6-.7 1-1.7.9-2.7-.8 0-1.9.6-2.5 1.3-.5.6-1 1.6-.9 2.6.9.1 1.8-.5 2.5-1.2z"/></svg>App&nbsp;Store</span>
-            </div>
-            <h3 class="review-title">Super Triathlon App</h3>
-            <p class="review-text">Die App ist super. Ich habe viele andere Apps und M&ouml;glichkeiten getestet. F&uuml;r mich mit wechselnden Dienstzeiten optimal.</p>
-            <figcaption class="review-meta"><span class="review-avatar">A</span><span class="review-meta-text"><strong>araynec</strong><span>22. September</span></span></figcaption>
-          </figure>
-          <figure class="review-card">
-            <div class="review-card-top">
-              <span class="review-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
-              <span class="review-source"><svg class="review-source-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.3 12.9c0-2.1 1.7-3.1 1.8-3.2-1-1.4-2.5-1.6-3-1.7-1.3-.1-2.5.8-3.1.8s-1.6-.8-2.7-.7c-1.4 0-2.7.8-3.4 2-1.4 2.5-.4 6.2 1 8.2.7 1 1.5 2.1 2.6 2.1 1 0 1.4-.7 2.7-.7s1.6.7 2.7.6c1.1 0 1.8-1 2.5-2 .8-1.1 1.1-2.2 1.1-2.3-.1 0-2.1-.8-2.1-3.2zM14.3 6.5c.6-.7 1-1.7.9-2.7-.8 0-1.9.6-2.5 1.3-.5.6-1 1.6-.9 2.6.9.1 1.8-.5 2.5-1.2z"/></svg>App&nbsp;Store</span>
-            </div>
-            <h3 class="review-title">Geniale App f&uuml;r Jedermann</h3>
-            <p class="review-text">Diese App hilft Triathleten, die nicht durch das Dickicht der Zahlen durchsteigen, aber trotzdem zielgerichtet trainieren wollen. Ich bin pers&ouml;nlich sehr begeistert, obwohl ich schon &uuml;ber 10 Jahre Erfahrung habe. Trainingsplanung, Auswertung, Renn-Strategie. Alles wirkt solide und gut durchdacht. Der Support ist direkt und sehr freundlich. F&uuml;r den Preis gibt es derzeit nichts Besseres auf dem deutschen Markt.</p>
-            <figcaption class="review-meta"><span class="review-avatar">T</span><span class="review-meta-text"><strong>Toe051123</strong><span>12. September</span></span></figcaption>
-          </figure>
-          <figure class="review-card">
-            <div class="review-card-top">
-              <span class="review-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
-              <span class="review-source"><svg class="review-source-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.3 12.9c0-2.1 1.7-3.1 1.8-3.2-1-1.4-2.5-1.6-3-1.7-1.3-.1-2.5.8-3.1.8s-1.6-.8-2.7-.7c-1.4 0-2.7.8-3.4 2-1.4 2.5-.4 6.2 1 8.2.7 1 1.5 2.1 2.6 2.1 1 0 1.4-.7 2.7-.7s1.6.7 2.7.6c1.1 0 1.8-1 2.5-2 .8-1.1 1.1-2.2 1.1-2.3-.1 0-2.1-.8-2.1-3.2zM14.3 6.5c.6-.7 1-1.7.9-2.7-.8 0-1.9.6-2.5 1.3-.5.6-1 1.6-.9 2.6.9.1 1.8-.5 2.5-1.2z"/></svg>App&nbsp;Store</span>
-            </div>
-            <h3 class="review-title">Super App</h3>
-            <p class="review-text">Trainingsplanung mit KI-Unterst&uuml;tzung. Gebe selten Geld f&uuml;r Apps aus, jedoch f&uuml;r diese App lohnt es sich. St&auml;ndig neue Features, Bugs werden schnell behoben. Bietet deutlich Mehrwert gegen&uuml;ber dem manuellen Import der Trainings in KI-Chatmodelle. Weiter so!</p>
-            <figcaption class="review-meta"><span class="review-avatar">R</span><span class="review-meta-text"><strong>Rostbratwrst</strong><span>11. September</span></span></figcaption>
-          </figure>
-          <figure class="review-card">
-            <div class="review-card-top">
-              <span class="review-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
-              <span class="review-source"><svg class="review-source-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.3 12.9c0-2.1 1.7-3.1 1.8-3.2-1-1.4-2.5-1.6-3-1.7-1.3-.1-2.5.8-3.1.8s-1.6-.8-2.7-.7c-1.4 0-2.7.8-3.4 2-1.4 2.5-.4 6.2 1 8.2.7 1 1.5 2.1 2.6 2.1 1 0 1.4-.7 2.7-.7s1.6.7 2.7.6c1.1 0 1.8-1 2.5-2 .8-1.1 1.1-2.2 1.1-2.3-.1 0-2.1-.8-2.1-3.2zM14.3 6.5c.6-.7 1-1.7.9-2.7-.8 0-1.9.6-2.5 1.3-.5.6-1 1.6-.9 2.6.9.1 1.8-.5 2.5-1.2z"/></svg>App&nbsp;Store</span>
-            </div>
-            <h3 class="review-title">Lebensnahe TrainingsApp</h3>
-            <p class="review-text">Super App, die sich dem Leben anpasst. Coach Kona wird zur besten Freundin und hat auf jede Frage eine gute Antwort. Ich liebe die Flexibilit&auml;t trotz Trainingsplan!</p>
-            <figcaption class="review-meta"><span class="review-avatar">N</span><span class="review-meta-text"><strong>nze nze</strong><span>7. September</span></span></figcaption>
-          </figure>
-          <figure class="review-card">
-            <div class="review-card-top">
-              <span class="review-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
-              <span class="review-source"><svg class="review-source-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M5 3l14 9-14 9V3z"/></svg>Google Play</span>
-            </div>
-            <p class="review-text">Finde die App super bisher. Ich hab nicht 15 Stunden pro Woche. Ich hab Kinder, Job, Beziehung. Will trotzdem beim Ironman am Start stehen und deswegen so wenig Zeit wie m&ouml;glich in Trainingsplanung oder dergleichen verbringen &ndash; gerade hier nimmt die App quasi alles ab.</p>
-            <figcaption class="review-meta"><span class="review-avatar">P</span><span class="review-meta-text"><strong>Paprika Chips</strong><span>27. Juni</span></span></figcaption>
-          </figure>
-          <figure class="review-card">
-            <div class="review-card-top">
-              <span class="review-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
-              <span class="review-source"><svg class="review-source-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.3 12.9c0-2.1 1.7-3.1 1.8-3.2-1-1.4-2.5-1.6-3-1.7-1.3-.1-2.5.8-3.1.8s-1.6-.8-2.7-.7c-1.4 0-2.7.8-3.4 2-1.4 2.5-.4 6.2 1 8.2.7 1 1.5 2.1 2.6 2.1 1 0 1.4-.7 2.7-.7s1.6.7 2.7.6c1.1 0 1.8-1 2.5-2 .8-1.1 1.1-2.2 1.1-2.3-.1 0-2.1-.8-2.1-3.2zM14.3 6.5c.6-.7 1-1.7.9-2.7-.8 0-1.9.6-2.5 1.3-.5.6-1 1.6-.9 2.6.9.1 1.8-.5 2.5-1.2z"/></svg>App Store</span>
-            </div>
-            <h3 class="review-title">Endlich ein Plan, der zu meinem Leben als Mama passt!</h3>
-            <p class="review-text">Dank RaceMind habe ich meinen Halbmarathon in einer neuen Bestzeit gefinisht, die ich mir selbst nie zugetraut h&auml;tte! Mit zwei Kleinkindern ist mein Alltag oft chaotisch, aber die Flexibilit&auml;t der App ist Gold wert. Besonders genial: Die Anpassung an den Zyklus. Da ich stark unter PMS leide, war es eine totale Entlastung, dass das Training in dieser Zeit R&uuml;cksicht auf meine Verfassung nimmt.</p>
-            <figcaption class="review-meta"><span class="review-avatar">P</span><span class="review-meta-text"><strong>pawa1977</strong><span>6. Mai</span></span></figcaption>
-          </figure>
-          <figure class="review-card">
-            <div class="review-card-top">
-              <span class="review-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
-              <span class="review-source"><svg class="review-source-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M5 3l14 9-14 9V3z"/></svg>Google&nbsp;Play</span>
-            </div>
-            <p class="review-text">Ich bin sehr zufrieden mit der App. Sie nutzt alle Daten von Garmin, auch Schlaf und Erholung, und passt das Training dementsprechend an. Auch f&uuml;r Schichtdienstler perfekt: Ich gebe einmal in der Woche meine Arbeitszeiten und Verf&uuml;gbarkeit durch, und mein Plan wird perfekt darauf abgestimmt.</p>
-            <figcaption class="review-meta"><span class="review-avatar">T</span><span class="review-meta-text"><strong>Thomas L.</strong><span>1. August</span></span></figcaption>
-          </figure>
-          <figure class="review-card">
-            <div class="review-card-top">
-              <span class="review-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
-              <span class="review-source"><svg class="review-source-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.3 12.9c0-2.1 1.7-3.1 1.8-3.2-1-1.4-2.5-1.6-3-1.7-1.3-.1-2.5.8-3.1.8s-1.6-.8-2.7-.7c-1.4 0-2.7.8-3.4 2-1.4 2.5-.4 6.2 1 8.2.7 1 1.5 2.1 2.6 2.1 1 0 1.4-.7 2.7-.7s1.6.7 2.7.6c1.1 0 1.8-1 2.5-2 .8-1.1 1.1-2.2 1.1-2.3-.1 0-2.1-.8-2.1-3.2zM14.3 6.5c.6-.7 1-1.7.9-2.7-.8 0-1.9.6-2.5 1.3-.5.6-1 1.6-.9 2.6.9.1 1.8-.5 2.5-1.2z"/></svg>App&nbsp;Store</span>
-            </div>
-            <h3 class="review-title">Unfassbares Potenzial</h3>
-            <p class="review-text">Die App ist sehr intuitiv und entwickelt sich Tag f&uuml;r Tag weiter. Als Kunde kann man mitgestalten, und W&uuml;nsche werden &uuml;bernommen. Perfekt f&uuml;r jede Art von Wettkampfvorbereitung.</p>
-            <figcaption class="review-meta"><span class="review-avatar">R</span><span class="review-meta-text"><strong>RomanBa99</strong><span>27. August</span></span></figcaption>
-          </figure>
-          <figure class="review-card">
-            <div class="review-card-top">
-              <span class="review-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
-              <span class="review-source"><svg class="review-source-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M5 3l14 9-14 9V3z"/></svg>Google&nbsp;Play</span>
-            </div>
-            <p class="review-text">Zweite Mitteldistanz, erste mit RaceMind. Ich muss nicht mehr &uuml;berlegen, ob ich auf Kurs bin &ndash; die App rechnet das mit. Die Pacing-Strategie f&uuml;rs Rennen sa&szlig;: 11 Minuten schneller gefinisht als prognostiziert.</p>
-            <figcaption class="review-meta"><span class="review-avatar">D</span><span class="review-meta-text"><strong>David</strong><span>3. Mai</span></span></figcaption>
-          </figure>
-          <figure class="review-card">
-            <div class="review-card-top">
-              <span class="review-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
-              <span class="review-source"><svg class="review-source-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.3 12.9c0-2.1 1.7-3.1 1.8-3.2-1-1.4-2.5-1.6-3-1.7-1.3-.1-2.5.8-3.1.8s-1.6-.8-2.7-.7c-1.4 0-2.7.8-3.4 2-1.4 2.5-.4 6.2 1 8.2.7 1 1.5 2.1 2.6 2.1 1 0 1.4-.7 2.7-.7s1.6.7 2.7.6c1.1 0 1.8-1 2.5-2 .8-1.1 1.1-2.2 1.1-2.3-.1 0-2.1-.8-2.1-3.2zM14.3 6.5c.6-.7 1-1.7.9-2.7-.8 0-1.9.6-2.5 1.3-.5.6-1 1.6-.9 2.6.9.1 1.8-.5 2.5-1.2z"/></svg>App Store</span>
-            </div>
-            <h3 class="review-title">Super Hilfe, um Struktur ins Training zu bekommen</h3>
-            <p class="review-text">Ich trainiere neben Job und Familie und brauche vor allem Struktur. Die App nimmt mir das ab, danke.</p>
-            <figcaption class="review-meta"><span class="review-avatar">J</span><span class="review-meta-text"><strong>JaP1091</strong><span>7. Juli</span></span></figcaption>
-          </figure>
-          <figure class="review-card">
-            <div class="review-card-top">
-              <span class="review-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
-              <span class="review-source"><svg class="review-source-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M5 3l14 9-14 9V3z"/></svg>Google&nbsp;Play</span>
-            </div>
-            <p class="review-text">Super App. War eine Woche krank. Die App hat pausiert und danach schrittweise wieder hochgefahren. Kein &bdquo;jetzt musst du nachholen&ldquo;. Das ist viel wert, wenn man nebenbei einen Vollzeitjob hat.</p>
-            <figcaption class="review-meta"><span class="review-avatar">S</span><span class="review-meta-text"><strong>Simon</strong><span>17. Juni</span></span></figcaption>
-          </figure>
-          <figure class="review-card">
-            <div class="review-card-top">
-              <span class="review-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
-              <span class="review-source"><svg class="review-source-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.3 12.9c0-2.1 1.7-3.1 1.8-3.2-1-1.4-2.5-1.6-3-1.7-1.3-.1-2.5.8-3.1.8s-1.6-.8-2.7-.7c-1.4 0-2.7.8-3.4 2-1.4 2.5-.4 6.2 1 8.2.7 1 1.5 2.1 2.6 2.1 1 0 1.4-.7 2.7-.7s1.6.7 2.7.6c1.1 0 1.8-1 2.5-2 .8-1.1 1.1-2.2 1.1-2.3-.1 0-2.1-.8-2.1-3.2zM14.3 6.5c.6-.7 1-1.7.9-2.7-.8 0-1.9.6-2.5 1.3-.5.6-1 1.6-.9 2.6.9.1 1.8-.5 2.5-1.2z"/></svg>App&nbsp;Store</span>
-            </div>
-            <h3 class="review-title">Starke Interaktion und Personalisierung der Trainingspl&auml;ne</h3>
-            <p class="review-text">Die Interaktion mit dem virtuellen Coach gef&auml;llt mir sehr gut. Die Personalisierung und Anpassung meiner Trainingspl&auml;ne ist sehr einfach und intuitiv. Au&szlig;erdem funktioniert die Verbindung zu meiner Garmin sehr gut und macht die Nutzung von RaceMind sehr effizient.</p>
-            <figcaption class="review-meta"><span class="review-avatar">P</span><span class="review-meta-text"><strong>PatrickG&ouml;teborg</strong><span>9. Mai</span></span></figcaption>
-          </figure>
-          <figure class="review-card">
-            <div class="review-card-top">
-              <span class="review-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
-              <span class="review-source"><svg class="review-source-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M5 3l14 9-14 9V3z"/></svg>Google Play</span>
-            </div>
-            <p class="review-text">Tolle App, die den pers&ouml;nlichen Coach ersetzt und mit der sich realistisch und gezielt auf eine Wunschzeit trainieren l&auml;sst. Sub-3 Marathon, ich komme. Toll ist auch die Workout-Bibliothek, und der Roast-me-Coachmodus deckt gnadenlos die Unstimmigkeiten im Training auf.</p>
-            <figcaption class="review-meta"><span class="review-avatar">T</span><span class="review-meta-text"><strong>Tom R.</strong><span>3. Mai</span></span></figcaption>
-          </figure>
-          <figure class="review-card">
-            <div class="review-card-top">
-              <span class="review-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
-              <span class="review-source"><svg class="review-source-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.3 12.9c0-2.1 1.7-3.1 1.8-3.2-1-1.4-2.5-1.6-3-1.7-1.3-.1-2.5.8-3.1.8s-1.6-.8-2.7-.7c-1.4 0-2.7.8-3.4 2-1.4 2.5-.4 6.2 1 8.2.7 1 1.5 2.1 2.6 2.1 1 0 1.4-.7 2.7-.7s1.6.7 2.7.6c1.1 0 1.8-1 2.5-2 .8-1.1 1.1-2.2 1.1-2.3-.1 0-2.1-.8-2.1-3.2zM14.3 6.5c.6-.7 1-1.7.9-2.7-.8 0-1.9.6-2.5 1.3-.5.6-1 1.6-.9 2.6.9.1 1.8-.5 2.5-1.2z"/></svg>App&nbsp;Store</span>
-            </div>
-            <h3 class="review-title">Gef&auml;llt mir richtig gut</h3>
-            <p class="review-text">Keine App, die dauernd schreit, dass man alles optimieren muss. Eher ruhig und klar. Genau das brauche ich beim Training neben Job und Familie.</p>
-            <figcaption class="review-meta"><span class="review-avatar">M</span><span class="review-meta-text"><strong>Mirihome</strong><span>17. Mai</span></span></figcaption>
-          </figure>
-          <figure class="review-card">
-            <div class="review-card-top">
-              <span class="review-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
-              <span class="review-source"><svg class="review-source-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M5 3l14 9-14 9V3z"/></svg>Google&nbsp;Play</span>
-            </div>
-            <p class="review-text">Die App ist noch recht neu auf dem Markt, aber trotzdem richtig gut. Auf W&uuml;nsche wird eingegangen, um die App besser zu machen, und der Support ist bemerkenswert. Der KI-Coach passt das Training wirklich immer an &ndash; auch wenn mal eine ungeplante Einheit dazwischenkommt. Ich kann die App nur empfehlen!</p>
-            <figcaption class="review-meta"><span class="review-avatar">E</span><span class="review-meta-text"><strong>Enrico R.</strong><span>5. September</span></span></figcaption>
-          </figure>
-          <figure class="review-card">
-            <div class="review-card-top">
-              <span class="review-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
-              <span class="review-source"><svg class="review-source-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.3 12.9c0-2.1 1.7-3.1 1.8-3.2-1-1.4-2.5-1.6-3-1.7-1.3-.1-2.5.8-3.1.8s-1.6-.8-2.7-.7c-1.4 0-2.7.8-3.4 2-1.4 2.5-.4 6.2 1 8.2.7 1 1.5 2.1 2.6 2.1 1 0 1.4-.7 2.7-.7s1.6.7 2.7.6c1.1 0 1.8-1 2.5-2 .8-1.1 1.1-2.2 1.1-2.3-.1 0-2.1-.8-2.1-3.2zM14.3 6.5c.6-.7 1-1.7.9-2.7-.8 0-1.9.6-2.5 1.3-.5.6-1 1.6-.9 2.6.9.1 1.8-.5 2.5-1.2z"/></svg>App Store</span>
-            </div>
-            <h3 class="review-title">Sehr happy!</h3>
-            <p class="review-text">Sehr zufrieden und innovativer Ansatz. Ich konnte sie noch nicht auf Wettkampf testen, aber der bisherige Eindruck nach drei Monaten Nutzung ist sehr gut. Eine App, die Sportler wirklich versteht. Und besser ist als alles, was ich bisher an Lauf-Apps getestet habe.</p>
-            <figcaption class="review-meta"><span class="review-avatar">M</span><span class="review-meta-text"><strong>MMausKinNRW</strong><span>22. Juni</span></span></figcaption>
-          </figure>
-          <figure class="review-card">
-            <div class="review-card-top">
-              <span class="review-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
-              <span class="review-source"><svg class="review-source-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M5 3l14 9-14 9V3z"/></svg>Google&nbsp;Play</span>
-            </div>
-            <p class="review-text">Beta-Tester seit der ersten Stunde, und es ist beeindruckend, wie sich die App weiterentwickelt hat. Hat mich super auf meinen ersten 70.3 vorbereitet &ndash; am Ende habe ich mein Ziel von unter 5 Stunden erreicht. Sehr einfache Bedienung, und die Chat-Integration ist sehr gelungen.</p>
-            <figcaption class="review-meta"><span class="review-avatar">B</span><span class="review-meta-text"><strong>Bruce H.</strong><span>23. April</span></span></figcaption>
-          </figure>
-          <figure class="review-card">
-            <div class="review-card-top">
-              <span class="review-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
-              <span class="review-source"><svg class="review-source-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.3 12.9c0-2.1 1.7-3.1 1.8-3.2-1-1.4-2.5-1.6-3-1.7-1.3-.1-2.5.8-3.1.8s-1.6-.8-2.7-.7c-1.4 0-2.7.8-3.4 2-1.4 2.5-.4 6.2 1 8.2.7 1 1.5 2.1 2.6 2.1 1 0 1.4-.7 2.7-.7s1.6.7 2.7.6c1.1 0 1.8-1 2.5-2 .8-1.1 1.1-2.2 1.1-2.3-.1 0-2.1-.8-2.1-3.2zM14.3 6.5c.6-.7 1-1.7.9-2.7-.8 0-1.9.6-2.5 1.3-.5.6-1 1.6-.9 2.6.9.1 1.8-.5 2.5-1.2z"/></svg>App&nbsp;Store</span>
-            </div>
-            <h3 class="review-title">Super Kontext</h3>
-            <p class="review-text">Frage abends mal &bdquo;warum morgen Intervalle?&ldquo; und bekomme eine Antwort, die meinen Plan kennt. Nicht generisch, sondern auf mein Training bezogen.</p>
-            <figcaption class="review-meta"><span class="review-avatar">A</span><span class="review-meta-text"><strong>Asa14</strong><span>10. Mai</span></span></figcaption>
-          </figure>
-          <figure class="review-card">
-            <div class="review-card-top">
-              <span class="review-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
-              <span class="review-source"><svg class="review-source-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M5 3l14 9-14 9V3z"/></svg>Google Play</span>
-            </div>
-            <p class="review-text">Ich bereite mich gerade auf meine erste Mitteldistanz vor und kann mich dabei sehr gut auf die App verlassen. Sie funktioniert reibungslos und gibt mir wissenschaftlich fundierte Pl&auml;ne an die Hand, die sich dann automatisch meiner Woche und Freizeit anpassen. So kann ich meinen Fokus voll und ganz auf mein Training legen und mir viel Zeit sparen.</p>
-            <figcaption class="review-meta"><span class="review-avatar">E</span><span class="review-meta-text"><strong>Erol C.</strong><span>21. Mai</span></span></figcaption>
-          </figure>
-          <figure class="review-card">
-            <div class="review-card-top">
-              <span class="review-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
-              <span class="review-source"><svg class="review-source-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.3 12.9c0-2.1 1.7-3.1 1.8-3.2-1-1.4-2.5-1.6-3-1.7-1.3-.1-2.5.8-3.1.8s-1.6-.8-2.7-.7c-1.4 0-2.7.8-3.4 2-1.4 2.5-.4 6.2 1 8.2.7 1 1.5 2.1 2.6 2.1 1 0 1.4-.7 2.7-.7s1.6.7 2.7.6c1.1 0 1.8-1 2.5-2 .8-1.1 1.1-2.2 1.1-2.3-.1 0-2.1-.8-2.1-3.2zM14.3 6.5c.6-.7 1-1.7.9-2.7-.8 0-1.9.6-2.5 1.3-.5.6-1 1.6-.9 2.6.9.1 1.8-.5 2.5-1.2z"/></svg>App&nbsp;Store</span>
-            </div>
-            <h3 class="review-title">Companion zum Triathlon</h3>
-            <p class="review-text">Tolle App zur Vorbereitung auf meinen Triathlon. Gerade das dynamische Anpassen des Plans gef&auml;llt mir gut, wof&uuml;r sich das Abo definitiv lohnt: Ich kann flexibel sein, und mein Trainingsplan wird perfekt auf mich angepasst.</p>
-            <figcaption class="review-meta"><span class="review-avatar">F</span><span class="review-meta-text"><strong>FloS_96</strong><span>1. Mai</span></span></figcaption>
-          </figure>
-          <figure class="review-card">
-            <div class="review-card-top">
-              <span class="review-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
-              <span class="review-source"><svg class="review-source-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M5 3l14 9-14 9V3z"/></svg>Google&nbsp;Play</span>
-            </div>
-            <p class="review-text">Ich habe viele KI-basierte Coaches genutzt. Die meisten folgen festen Trainingsmustern. RaceMind ist die anpassungsf&auml;higste und bequemste App, die ich verwende.</p>
-            <figcaption class="review-meta"><span class="review-avatar">D</span><span class="review-meta-text"><strong>Dimitris A.</strong><span>3. August</span></span></figcaption>
-          </figure>
-          <figure class="review-card">
-            <div class="review-card-top">
-              <span class="review-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
-              <span class="review-source"><svg class="review-source-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M5 3l14 9-14 9V3z"/></svg>Google Play</span>
-            </div>
-            <p class="review-text">Bin vor Jahren mal einen Halbmarathon gelaufen und hab es danach nie wieder geschafft, einen Trainingsplan durchzuziehen. Habe es dann mit der App nochmal probiert und war positiv &uuml;berrascht, wie einfach und intuitiv alles funktioniert &ndash; die App ist echt eine super Unterst&uuml;tzung, um im Alltag dranzubleiben.</p>
-            <figcaption class="review-meta"><span class="review-avatar">R</span><span class="review-meta-text"><strong>Ronja S.</strong><span>4. Mai</span></span></figcaption>
+            <figcaption class="review-meta"><span class="review-meta-text"><strong>Ronja S.</strong><span>4. Mai</span></span></figcaption>
           </figure>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- ════════════ COMPARISON ════════════ -->
-  <section class="section section--compare">
+  <section class="section home-compare" aria-labelledby="home-compare-title">
     <div class="container">
-      <h2 class="section-title reveal">Warum RaceMind statt statischer Plan?</h2>
-      <p class="section-subtitle reveal">Kurzer Vergleich, worin der Unterschied im Alltag wirklich liegt.</p>
-      <div class="compare-cards reveal">
-
-        <div class="compare-card">
-          <div class="compare-card-head">
-            <span class="compare-card-icon">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5"/></svg>
-            </span>
-            <h3>Statischer Plan</h3>
-          </div>
-          <ul class="compare-card-list">
-            <li><span class="cross">&#10007;</span><span>Starr und unflexibel bei Ausf&auml;llen</span></li>
-            <li><span class="cross">&#10007;</span><span>Keine Analyse nach jeder Einheit</span></li>
-            <li><span class="cross">&#10007;</span><span>Kein Feedback bei Fragen</span></li>
-          </ul>
-          <div class="compare-card-price">
-            <span class="ccp-label">Preis</span>
-            <span class="ccp-value">Einmalig 30&ndash;80&nbsp;&euro;</span>
-          </div>
-        </div>
-
-        <div class="compare-card compare-card--highlight">
-          <span class="compare-card-badge">Empfohlen</span>
-          <div class="compare-card-head">
-            <span class="compare-card-icon compare-card-icon--primary">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></svg>
-            </span>
-            <h3>RaceMind</h3>
-          </div>
-          <ul class="compare-card-list">
-            <li><span class="check">&#10003;</span><span>Automatisch &amp; w&ouml;chentlich adaptiv</span></li>
-            <li><span class="check">&#10003;</span><span>Sofortige Analyse in Klartext</span></li>
-            <li><span class="check">&#10003;</span><span>24/7 Coach-Chat mit vollem Kontext</span></li>
-            <li><span class="check">&#10003;</span><span>Integration von HRV, Schlaf, Belastung</span></li>
-          </ul>
-          <div class="compare-card-price">
-            <span class="ccp-label">Preis</span>
-            <span class="ccp-value ccp-value--primary">Ab 7,08&nbsp;&euro; / Monat</span>
-          </div>
-        </div>
-
-        <div class="compare-card">
-          <div class="compare-card-head">
-            <span class="compare-card-icon">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg>
-            </span>
-            <h3>Menschlicher Coach</h3>
-          </div>
-          <ul class="compare-card-list">
-            <li><span class="check">&#10003;</span><span>Individuell &amp; pers&ouml;nlich</span></li>
-            <li><span class="cross">&#10007;</span><span>Feedback oft mit Verz&ouml;gerung</span></li>
-            <li><span class="cross">&#10007;</span><span>Analyse meist nur w&ouml;chentlich</span></li>
-          </ul>
-          <div class="compare-card-price">
-            <span class="ccp-label">Preis</span>
-            <span class="ccp-value">150&ndash;400&nbsp;&euro; / Monat</span>
-          </div>
-        </div>
-
+      <div class="home-section-head">
+        <p class="home-kicker">Im Vergleich</p>
+        <h2 class="section-title" id="home-compare-title">Warum RaceMind statt statischer Plan?</h2>
+        <p>Kurzer Vergleich, worin der Unterschied im Alltag wirklich liegt.</p>
       </div>
-    </div>
-  </section>
-
-  <!-- ════════════ SO FUNKTIONIERT'S ════════════ -->
-  <section class="section" id="how-it-works">
-    <div class="container">
-      <h2 class="section-title reveal">So funktioniert's</h2>
-      <p class="section-subtitle reveal">Plan-Anpassungen passieren proaktiv (z.&thinsp;B. nach Check-ins/Belastung) oder auf deinen Wunsch (z.&thinsp;B. &bdquo;verschiebe diese Einheit&ldquo;).</p>
-      <div class="steps">
-        <div class="steps-line"></div>
-        <div class="step reveal">
-          <div class="step-dot">1</div>
-          <h4>Ziel setzen</h4>
-          <p>W&auml;hle dein Rennen (von 5&nbsp;km oder Sprint bis Marathon und Langdistanz) und deine Zielzeit.</p>
+      <div class="home-compare-grid">
+        <div class="home-compare-column">
+          <h3>Statischer Plan</h3>
+          <ul>
+            <li>Starr und unflexibel bei Ausf&auml;llen</li>
+            <li>Keine Analyse nach jeder Einheit</li>
+            <li>Kein Feedback bei Fragen</li>
+          </ul>
+          <p><span>Preis</span> Einmalig 30&ndash;80&nbsp;&euro;</p>
         </div>
-        <div class="step reveal">
-          <div class="step-dot">2</div>
-          <h4>Status erfassen</h4>
-          <p>Verbinde dein Wearable oder gib Daten manuell ein.</p>
+        <div class="home-compare-column home-compare-racemind">
+          <h3>RaceMind</h3>
+          <ul>
+            <li>Automatisch &amp; w&ouml;chentlich adaptiv</li>
+            <li>Sofortige Analyse in Klartext</li>
+            <li>24/7 Coach-Chat mit vollem Kontext</li>
+            <li>Integration von HRV, Schlaf, Belastung</li>
+          </ul>
+          <p><span>Preis</span> Ab 7,08&nbsp;&euro; / Monat</p>
         </div>
-        <div class="step reveal">
-          <div class="step-dot">3</div>
-          <h4>Realit&auml;ts-Check</h4>
-          <p>Du bekommst sofort eine Prognose, die zeigt, ob du auf Kurs bist.</p>
-        </div>
-        <div class="step reveal">
-          <div class="step-dot">4</div>
-          <h4>Woche f&uuml;r Woche besser</h4>
-          <p>Dein Plan wird laufend angepasst. Nach jeder Einheit bekommst du Feedback.</p>
+        <div class="home-compare-column">
+          <h3>Menschlicher Coach</h3>
+          <ul>
+            <li>Individuell &amp; pers&ouml;nlich</li>
+            <li>Feedback oft mit Verz&ouml;gerung</li>
+            <li>Analyse meist nur w&ouml;chentlich</li>
+          </ul>
+          <p><span>Preis</span> 150&ndash;400&nbsp;&euro; / Monat</p>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- ════════════ TRUST ════════════ -->
-  <section class="section section--trust">
-    <div class="container">
-      <div class="trust-grid reveal">
-        <div class="trust-badge">
-          <div class="trust-icon">&#127465;&#127466;</div>
-          <h4>Made in Germany</h4>
-          <p>Entwickelt in Freiburg. Hosting in der EU. <a href="about.html" style="color: var(--primary);">&Uuml;ber uns &rarr;</a></p>
-        </div>
-        <div class="trust-badge">
-          <div class="trust-icon">&#128274;</div>
-          <h4>DSGVO-konform</h4>
-          <p>Deine Daten geh&ouml;ren dir. Keine Weitergabe an Dritte.</p>
-        </div>
-        <div class="trust-badge">
-          <div class="trust-icon">&#9201;</div>
-          <h4>Funktioniert mit</h4>
-          <p>Garmin &middot; Apple Watch &middot; Polar &middot; Suunto &middot; COROS &middot; Strava &middot; intervals.icu &middot; ROUVY &middot; Zwift &middot; MyWhoosh</p>
-        </div>
+  <section class="section home-process" id="how-it-works">
+    <div class="container home-process-grid">
+      <div class="home-section-head">
+        <h2 class="section-title">So funktioniert's</h2>
+        <p>Plan-Anpassungen passieren proaktiv (z.&thinsp;B. nach Check-ins/Belastung) oder auf deinen Wunsch (z.&thinsp;B. &bdquo;verschiebe diese Einheit&ldquo;).</p>
+      </div>
+      <ol class="home-process-steps" role="list">
+        <li><span class="home-index" aria-hidden="true">01</span><div><h3>Ziel setzen</h3><p>W&auml;hle dein Rennen (von 5&nbsp;km oder Sprint bis Marathon und Langdistanz) und deine Zielzeit.</p></div></li>
+        <li><span class="home-index" aria-hidden="true">02</span><div><h3>Status erfassen</h3><p>Verbinde dein Wearable oder gib Daten manuell ein.</p></div></li>
+        <li><span class="home-index" aria-hidden="true">03</span><div><h3>Realit&auml;ts-Check</h3><p>Du bekommst sofort eine Prognose, die zeigt, ob du auf Kurs bist.</p></div></li>
+        <li><span class="home-index" aria-hidden="true">04</span><div><h3>Woche f&uuml;r Woche besser</h3><p>Dein Plan wird laufend angepasst. Nach jeder Einheit bekommst du Feedback.</p></div></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="home-founder" aria-labelledby="home-founder-title">
+    <div class="container home-founder-row">
+      <img src="images/founder-dominik.webp" width="800" height="1000" loading="lazy" decoding="async" alt="Dominik Winter, Gr&uuml;nder von RaceMind, mit Familie auf einem Boot">
+      <div>
+        <h2 id="home-founder-title">Warum es RaceMind gibt</h2>
+        <p>Ich wollte mich auf die Challenge Roth 2026 vorbereiten, und keine der bestehenden Apps hat wirklich gepasst. Als zweifacher Vater und Unternehmer wei&szlig; ich, wie schwer es ist, festes Training in einen vollen Alltag zu bekommen. Genau daf&uuml;r ist RaceMind da.</p>
+        <p class="home-founder-signature">Dominik Winter &middot; Gr&uuml;nder von RaceMind</p>
+        <a class="home-text-link" href="about.html">Zur Geschichte von RaceMind <span aria-hidden="true">&rarr;</span></a>
       </div>
     </div>
   </section>
+
+  <aside class="home-trust">
+    <div class="container home-trust-row">
+      <p><strong>Made in Germany</strong><br>Entwickelt in Freiburg. Hosting in der EU. <a class="home-text-link" href="about.html">&Uuml;ber uns <span aria-hidden="true">&rarr;</span></a></p>
+      <p><strong>DSGVO-konform</strong><br>Deine Daten geh&ouml;ren dir. Keine Weitergabe an Dritte.</p>
+      <p><strong>Funktioniert mit</strong><br>Garmin &middot; Apple Watch &middot; Polar &middot; Suunto &middot; COROS &middot; Strava &middot; intervals.icu &middot; ROUVY &middot; Zwift &middot; MyWhoosh</p>
+    </div>
+  </aside>
 
   <!-- ════════════ PRICING ════════════ -->
   <section class="section section--pricing" id="pricing">
     <div class="container">
-      <h2 class="section-title reveal">Preise.</h2>
-      <p class="section-subtitle reveal">14 Tage kostenlos testen, ohne Zahlungsdaten.</p>
+      <h2 class="section-title">Preise.</h2>
+      <p class="section-subtitle">14 Tage kostenlos testen, ohne Zahlungsdaten.</p>
       <!-- Browser prices (app_config.web_paywall): early bird in the first 4 trial days,
            Supporter has none. The app prices sit small below (Dominik 27.11.2026). -->
-      <div class="pricing-grid pricing-grid--tiers reveal">
+      <div class="pricing-grid pricing-grid--tiers">
         <div class="pricing-card pricing-card--highlight">
           <span class="pricing-badge">Fr&uuml;hbucher</span>
           <h3>12 Monate</h3>
@@ -903,8 +601,8 @@
           <a href="https://app.race-mind.com/?utm_source=website&amp;utm_medium=pricing&amp;utm_campaign=web_earlybird" class="btn btn-secondary pricing-cta">Im Browser starten</a>
         </div>
       </div>
-      <p class="pricing-app reveal">In der App 89&nbsp;&euro; / Jahr oder 10,90&nbsp;&euro; / Monat, Supporter 299&nbsp;&euro;.</p>
-      <div class="pricing-stores reveal">
+      <p class="pricing-app">In der App 89&nbsp;&euro; / Jahr oder 10,90&nbsp;&euro; / Monat, Supporter 299&nbsp;&euro;.</p>
+      <div class="pricing-stores">
         <span class="pricing-stores-label">Oder direkt in der App:</span>
         <div class="download-buttons">
           <a href="https://apps.apple.com/app/race-mind/id6759935305" class="store-btn store-btn--ios">
@@ -917,40 +615,40 @@
             </a>
         </div>
       </div>
-      <p class="pricing-note reveal"><em>Fr&uuml;hbucherpreise in den ersten 4 Tagen der Testphase, danach im Browser 107&nbsp;&euro; / 12 Monate und 36&nbsp;&euro; / 3 Monate, in der App 112,99&nbsp;&euro; / Jahr und 12,99&nbsp;&euro; / Monat. Im Browser per &Uuml;berweisung auf app.race-mind.com, als Einmalkauf ohne Verl&auml;ngerung. App-Preise f&uuml;r Deutschland und &Ouml;sterreich. Alle Preise inkl. MwSt.</em></p>
+      <p class="pricing-note"><em>Fr&uuml;hbucherpreise in den ersten 4 Tagen der Testphase, danach im Browser 107&nbsp;&euro; / 12 Monate und 36&nbsp;&euro; / 3 Monate, in der App 112,99&nbsp;&euro; / Jahr und 12,99&nbsp;&euro; / Monat. Im Browser per &Uuml;berweisung auf app.race-mind.com, als Einmalkauf ohne Verl&auml;ngerung. App-Preise f&uuml;r Deutschland und &Ouml;sterreich. Alle Preise inkl. MwSt.</em></p>
     </div>
   </section>
 
   <!-- ════════════ FAQ ════════════ -->
   <section class="section section--faq" id="faq">
     <div class="container">
-      <h2 class="section-title reveal">H&auml;ufige Fragen</h2>
+      <h2 class="section-title">H&auml;ufige Fragen</h2>
       <div class="faq-list">
-        <details class="faq-item reveal">
+        <details class="faq-item">
           <summary>&bdquo;Ich trainiere schon lange &ndash; ist RaceMind nur f&uuml;r Anf&auml;nger?&ldquo;</summary>
           <p>Nein. Gerade wenn deine Zeiten stagnieren, hilft RaceMind, Struktur und Periodisierung ins Training zu bringen. Deine bestehenden Daten aus Garmin, COROS, Strava oder <a href="https://intervals.icu" target="_blank" rel="noopener">intervals.icu</a> werden nicht nur angezeigt, sondern in einen Plan, eine Zielzeit-Prognose und konkrete Entscheidungen f&uuml;r deine Woche &uuml;bersetzt.</p>
         </details>
-        <details class="faq-item reveal">
+        <details class="faq-item">
           <summary>&bdquo;Was passiert, wenn ich eine Woche gar nicht trainieren kann?&ldquo;</summary>
           <p>Dann musst du nichts nachholen. RaceMind kann Einheiten verschieben, anpassen oder &uuml;berspringen, ohne dass deine Woche komplett auseinanderf&auml;llt. Wenn eine einzelne &Auml;nderung nicht mehr reicht, wird die Woche neu geplant statt einfach alles nach hinten zu schieben.</p>
         </details>
-        <details class="faq-item reveal">
+        <details class="faq-item">
           <summary>&bdquo;Wie sch&uuml;tzt mich RaceMind vor &Uuml;berlastung und Verletzungen?&ldquo;</summary>
           <p>RaceMind bewertet nicht nur, was du leisten k&ouml;nntest, sondern auch, was gerade sinnvoll ist. Gerade f&uuml;r Einsteiger drosselt die Engine bewusst &ndash; Schutz vor zu hart und zu viel. Schlaf, HRV, Ruhepuls und Belastung flie&szlig;en mit ein. Wichtig bleibt: RaceMind ist ein Trainings-Coach, kein Ersatz f&uuml;r &auml;rztliche oder physiotherapeutische Einsch&auml;tzung.</p>
         </details>
-        <details class="faq-item reveal">
+        <details class="faq-item">
           <summary>&bdquo;Wie funktioniert das Cycle Tracking &ndash; und muss ich das nutzen?&ldquo;</summary>
           <p>Du musst es nicht nutzen. Wenn du es aktivierst, kann RaceMind deinen Zyklus als zus&auml;tzlichen Kontext f&uuml;r Belastung und Planung ber&uuml;cksichtigen. Je nach Pr&auml;ferenz kann der Plan in dieser Zeit normal weiterlaufen, etwas vorsichtiger werden oder Periodentage st&auml;rker sch&uuml;tzen.</p>
         </details>
-        <details class="faq-item reveal">
+        <details class="faq-item">
           <summary>&bdquo;Was unterscheidet euch von TrainingPeaks/TriDot/Humango?&ldquo;</summary>
           <p>RaceMind kombiniert drei Dinge, die oft getrennt voneinander auftreten: Anpassung, Erkl&auml;rbarkeit und direkte Handlung. Statt nur Daten zu zeigen, erkl&auml;rt dir der Coach, was sie bedeuten. Statt nur Empfehlungen zu geben, kann RaceMind Einheiten direkt verschieben oder die Woche neu planen. Wie wir bei Preis und Funktionen neben TrainingPeaks, enduco und weiteren Apps abschneiden, zeigt unser <a href="vergleich/">Vergleich der Triathlon-Apps</a>.</p>
         </details>
-        <details class="faq-item reveal">
+        <details class="faq-item">
           <summary>&bdquo;Gibt es RaceMind auch am Laptop oder iPad?&ldquo;</summary>
           <p>Ja. Unter app.race-mind.com l&auml;uft RaceMind auch im Browser, oben auf dieser Seite &uuml;ber &bdquo;Web-App&ldquo;. Neu bei RaceMind? Dein Konto legst du direkt dort an, am Rechner wie auf dem Handy. Hast du schon eins, meldest du dich mit demselben Login an wie in der App. Dann siehst du die Woche als Raster aller Tage, verschiebst Einheiten mit der Maus und planst mit dem Coach. Garmin, COROS, intervals.icu und ROUVY verbindest du auch im Browser, Strava, Apple Health und Health Connect nur in der App.</p>
         </details>
-        <details class="faq-item reveal">
+        <details class="faq-item">
           <summary>&bdquo;Kann ich meinen Plan k&uuml;ndigen / pausieren, wenn ich nicht mehr trainiere?&ldquo;</summary>
           <p>Ja, du kannst jederzeit k&uuml;ndigen. Die K&uuml;ndigung l&auml;uft &uuml;ber die Abo-Verwaltung im App Store oder bei Google Play. Und wenn du dein Konto komplett l&ouml;schen willst, ist auch das m&ouml;glich.</p>
         </details>
@@ -960,12 +658,10 @@
 
   <!-- ════════════ DOWNLOAD CTA ════════════ -->
   <section class="section section--download" id="download">
-    <div class="hero-glow hero-glow--orange"></div>
-    <div class="hero-glow hero-glow--cyan"></div>
     <div class="container download-inner">
-      <h2 class="reveal">Dein Ziel. Dein Rennen. Dein Coach.<br><span class="gradient-text">Jetzt starten.</span></h2>
-      <p class="reveal" style="color: var(--muted); margin-bottom: 1.75rem;">14 Tage kostenlos &middot; ohne Zahlungsdaten &middot; jederzeit k&uuml;ndbar.</p>
-      <div class="download-buttons reveal">
+      <h2>Dein Ziel. Dein Rennen. Dein Coach.<br><span class="home-accent">Jetzt starten.</span></h2>
+      <p style="color: var(--muted); margin-bottom: 1.75rem;">14 Tage kostenlos &middot; ohne Zahlungsdaten &middot; jederzeit k&uuml;ndbar.</p>
+      <div class="download-buttons">
         <a href="https://apps.apple.com/app/race-mind/id6759935305" class="store-btn store-btn--ios">
           <svg class="store-icon" viewBox="0 0 24 24" fill="currentColor"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.8-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/></svg>
           App Store
@@ -980,14 +676,11 @@
 
   <!-- ════════════ CONTACT ════════════ -->
   <section class="section" id="contact">
-    <div class="container contact-split">
-      <div class="contact-image reveal">
-        <img width="1080" height="2182" src="images/mood-run-1080.webp" srcset="images/mood-run-720.webp 720w, images/mood-run-1080.webp 1080w" sizes="(max-width: 768px) 360px, 480px" loading="lazy" decoding="async" class="mockup-img mockup-img--mood" alt="RaceMind App mit Laufschuhen und Trainingsnotizen">
-      </div>
+    <div class="container home-contact">
       <div class="contact-form-wrapper">
-        <h2 class="section-title reveal">Kontakt</h2>
-        <p class="contact-sub reveal">Fragen, Feedback oder Interesse an einer Zusammenarbeit? Schreib uns!</p>
-        <form class="contact-form reveal" data-source="contact">
+        <h2 class="section-title">Kontakt</h2>
+        <p class="contact-sub">Fragen, Feedback oder Interesse an einer Zusammenarbeit? Schreib uns!</p>
+        <form class="contact-form" data-source="contact">
           <input type="checkbox" name="botcheck" style="display:none">
           <div class="form-row">
             <div class="form-group">
@@ -1012,6 +705,8 @@
       </div>
     </div>
   </section>
+
+  </main>
 
   <!-- ════════════ FOOTER ════════════ -->
   <footer class="footer">
@@ -1038,51 +733,9 @@
   </footer>
 
   <script src="script.js"></script>
-  <script>
-    // Hero self-selection: rotate highlight, swap the synced mockup,
-    // and let hover/focus on a question take over (pauses rotation).
-    (function () {
-      var qs = document.querySelectorAll('.hero-q');
-      if (!qs.length) return;
-      var shots = document.querySelectorAll('.hero-shot');
-      var reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-      var i = 0;
-      var timer = null;
-
-      function setActive(n) {
-        i = n;
-        for (var j = 0; j < qs.length; j++) {
-          qs[j].classList.toggle('active', j === n);
-        }
-        for (var k = 0; k < shots.length; k++) {
-          shots[k].classList.toggle('is-active', k === n);
-        }
-      }
-
-      function start() {
-        if (reduced || timer) return;
-        timer = setInterval(function () {
-          setActive((i + 1) % qs.length);
-        }, 3500);
-      }
-
-      function stop() {
-        if (timer) { clearInterval(timer); timer = null; }
-      }
-
-      setActive(0);
-      start();
-
-      for (var q = 0; q < qs.length; q++) {
-        (function (idx) {
-          qs[idx].addEventListener('mouseenter', function () { stop(); setActive(idx); });
-          qs[idx].addEventListener('mouseleave', start);
-          qs[idx].addEventListener('focus', function () { stop(); setActive(idx); });
-          qs[idx].addEventListener('blur', start);
-        })(q);
-      }
-    })();
-  </script>
+  <script type="module" src="js/home-hero.js"></script>
+  <script type="module" src="js/home-stage.js"></script>
+  <script type="module" src="js/home-week-scene.js"></script>
 <!-- Cloudflare Web Analytics -->
 <script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "b0da8d71dcd94389a3ccf078dc6f5ed9"}'></script>
 <!-- End Cloudflare Web Analytics -->
