@@ -409,13 +409,13 @@ export function predictRaceDuration(thresholds, opts) {
                 const raceSpeedKmH = thresholdSpeedKmH * factor;
                 runHours = (dist.run / 1000) / raceSpeedKmH;
             }
-            runHours *= courseFactors.run;
             usedThresholds = true;
         }
         else {
             runHours = fallbackRunHours(opts.raceType, opts.level, dist.run);
             fallback.push('run');
         }
+        runHours *= courseFactors.run;
     }
     let bikeHours = 0;
     if (dist.bike > 0) {
@@ -423,13 +423,13 @@ export function predictRaceDuration(thresholds, opts) {
         const weight = thresholds.weight_kg;
         if (ftp && ftp > 0 && weight && weight > 0) {
             bikeHours = predictBikeHours(ftp, weight, dist.bike, opts.raceType, x, opts.seat ?? x);
-            bikeHours *= courseFactors.bike;
             usedThresholds = true;
         }
         else {
             bikeHours = fallbackBikeHours(opts.raceType, opts.level, dist.bike);
             fallback.push('bike');
         }
+        bikeHours *= courseFactors.bike;
     }
     let swimHours = 0;
     if (dist.swim > 0) {
@@ -438,13 +438,13 @@ export function predictRaceDuration(thresholds, opts) {
             const factor = swimCssFactorAt(opts.raceType, x);
             const racePacePer100m = css / factor;
             swimHours = (racePacePer100m * OW_FACTOR * (dist.swim / 100)) / 3600;
-            swimHours *= courseFactors.swim;
             usedThresholds = true;
         }
         else {
             swimHours = fallbackSwimHours(opts.raceType, opts.level, dist.swim);
             fallback.push('swim');
         }
+        swimHours *= courseFactors.swim;
     }
     const transition = (dist.t1_min + dist.t2_min) / 60;
     let total = runHours + bikeHours + swimHours + transition;
@@ -495,6 +495,8 @@ function predictBikeHours(ftp, weight, distanceM, raceType, x, seat) {
     const idealHours = (distanceM / 1000) / speedKmH;
     return idealHours / (BIKE_COURSE_REALITY[raceType] ?? BIKE_COURSE_REALITY_DEFAULT);
 }
+/** Share of a triathlon's table total per leg; transitions come on top. */
+export const TRI_FALLBACK_SHARES = { swim: 0.10, bike: 0.55, run: 0.35 };
 function fallbackRunHours(raceType, level, distanceM) {
     const baseDist = RACE_DISTANCES[raceType]?.run ?? distanceM;
     const baseHours = FALLBACK_HOURS[raceType]?.[level] ?? 3.0;
@@ -503,17 +505,17 @@ function fallbackRunHours(raceType, level, distanceM) {
     }
     // Tri run legs stay linear: the override is a course-length tweak of a few
     // percent, never a chosen distance.
-    return baseHours * 0.35 * (distanceM / baseDist);
+    return baseHours * TRI_FALLBACK_SHARES.run * (distanceM / baseDist);
 }
 function fallbackBikeHours(raceType, level, distanceM) {
     const baseDist = RACE_DISTANCES[raceType]?.bike ?? distanceM;
     const baseHours = FALLBACK_HOURS[raceType]?.[level] ?? 5.0;
-    return baseHours * 0.55 * (distanceM / baseDist);
+    return baseHours * TRI_FALLBACK_SHARES.bike * (distanceM / baseDist);
 }
 function fallbackSwimHours(raceType, level, distanceM) {
     const baseDist = RACE_DISTANCES[raceType]?.swim ?? distanceM;
     const baseHours = FALLBACK_HOURS[raceType]?.[level] ?? 5.0;
-    return baseHours * 0.10 * (distanceM / baseDist);
+    return baseHours * TRI_FALLBACK_SHARES.swim * (distanceM / baseDist);
 }
 function resolveDistances(opts) {
     const base = RACE_DISTANCES[opts.raceType] ?? RACE_DISTANCES.marathon;
