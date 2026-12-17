@@ -40,7 +40,7 @@
       </div>
 
       <h1>Privacy Policy</h1>
-      <p class="legal-meta">Version 1.24 &middot; Last updated: December 2026</p>
+      <p class="legal-meta">Version 1.25 &middot; Last updated: December 2026</p>
 
       <hr>
 
@@ -73,6 +73,7 @@
           <tr><td><strong>Training experience</strong></td><td>Experience duration, current weekly volume, available hours</td><td>Plan individualization</td></tr>
           <tr><td><strong>Performance data</strong></td><td>Running personal bests, cycling speed, swim pace, heart rate values (Max HR, LTHR, resting HR)</td><td>Threshold calculation, race prognosis</td></tr>
           <tr><td><strong>Health data</strong></td><td>Injuries and conditions (name, severity 1&ndash;5, body region)</td><td>Plan adjustment, injury management</td></tr>
+          <tr><td><strong>Well-being and food</strong> (optional)</td><td>Sleep, energy, muscles and stress of the day, calories eaten, your own daily goal</td><td>Daily training advice (well-being only), overview of your day, coaching responses</td></tr>
           <tr><td><strong>Race data</strong></td><td>Target race, date, distance, goal time</td><td>Training planning, prognosis</td></tr>
           <tr><td><strong>Availability</strong></td><td>Rest days, time slots (AM/PM)</td><td>Weekly planning</td></tr>
           <tr><td><strong>Chat messages</strong></td><td>Questions to the coach, feedback, mood check-ins</td><td>Coaching responses, plan adjustment</td></tr>
@@ -225,7 +226,7 @@
         </thead>
         <tbody>
           <tr><td>Training plan creation, analysis, prognosis, chat coaching, coach memory</td><td><strong>Art. 6(1)(b) GDPR</strong> &ndash; Performance of a contract</td></tr>
-          <tr><td>Processing health data (injuries, heart rate, HRV)</td><td><strong>Art. 9(2)(a) GDPR</strong> &ndash; Explicit consent</td></tr>
+          <tr><td>Processing health data (injuries, well-being, food, sleep, heart rate, HRV)</td><td><strong>Art. 9(2)(a) GDPR</strong> &ndash; Explicit consent</td></tr>
           <tr><td>Subscription management and payment processing</td><td><strong>Art. 6(1)(b) GDPR</strong> &ndash; Performance of a contract</td></tr>
           <tr><td>Emails about your invoice, payment and the end of your access</td><td><strong>Art. 6(1)(b) GDPR</strong> &ndash; Performance of a contract</td></tr>
           <tr><td>Confirming your withdrawal</td><td><strong>Art. 6(1)(c) GDPR</strong> &ndash; Legal obligation (Sec. 356a German Civil Code)</td></tr>
@@ -305,6 +306,7 @@
       <p>Your chat messages are sent to an AI service along with relevant training context to give you personalized answers. Depending on the conversation, this is a language model by OpenAI (GPT) that Microsoft runs in its data centers in the EU (Microsoft Azure, processing only in EU member states), or Google Gemini. We decide which service answers a conversation when it starts; if Microsoft Azure is overloaded or unavailable, Google Gemini answers. Chat histories are stored in our database. If you record a voice message, the recording is sent to Microsoft Azure to be converted into text (processing in the EU); if that service is unavailable, to Google Gemini. We do not store the recording itself.</p>
       <p>For both services: we do not transmit real names or email addresses, only pseudonymous user IDs. Neither Microsoft nor Google uses your data for its own purposes or to train AI models; OpenAI has no access. Both providers automatically check requests for abuse of their services. Microsoft stores only content that this check flags as suspicious, for a limited time within the EU; only authorized Microsoft employees located in the European Economic Area may view it. Google stores requests and responses for a limited period to detect abuse.</p>
       <p><strong>Coach memory:</strong> So that your coach knows you beyond single conversations, Google Gemini notes once a day from your new chat messages and your session notes (&ldquo;Note for your coach&rdquo;) what matters for your coaching in the long run &ndash; including health-related information. Your coach uses the memory in the chat and when analysing new sessions. Under Settings &rarr; Coach Personality &rarr; &ldquo;What your coach knows about you&rdquo; you can see every note and delete it. The &ldquo;Coach memory&rdquo; switch turns the feature off; when you do, we delete all notes.</p>
+      <p><strong>Well-being and food:</strong> If you enter how you feel or what you have eaten, your coach knows this in the chat, and so does the AI service that answers. For food, this is the calories per day and your daily goal. Both are optional. Food does not change your training plan. You can delete food entries in the App on the same day, and your daily goal at any time.</p>
 
       <h3>6.4 Health Data (Apple Health / Google Health Connect)</h3>
       <p>If you choose to connect Apple Health (iOS) or Google Health Connect (Android), the App reads the following data <strong>locally on your device</strong>:</p>
@@ -320,7 +322,9 @@
         <li>Health data is read directly from Apple Health / Health Connect on your device via the respective platform APIs</li>
         <li>Daily summaries (HRV, resting HR, sleep duration) are transmitted to our database (Supabase, EU) and stored there, linked to your user ID</li>
         <li>If you also have Intervals.icu connected, health data from that source takes priority; Apple Health / Health Connect data only fills in missing values</li>
-        <li>The <strong>raw values</strong> from Apple Health / Health Connect (HRV, resting heart rate, sleep stages) are <strong>never</strong> shared with third parties, used for advertising, or sent directly to AI services. Training metrics derived from them (e.g., thresholds, recovery status) may be included in AI-based coaching text generation (see Section 6.1). Injury information you enter during onboarding may also be included in those texts.</li>
+        <li>Data from Apple Health / Health Connect is <strong>never</strong> used for advertising or sold.</li>
+        <li><strong>Coach chat:</strong> If a conversation is about your recovery, your coach can look up the daily values of the past weeks (HRV, resting heart rate, sleep duration, sleep score). They are then sent to the AI service that answers the conversation (see Section 6.3). Sleep stages are not included.</li>
+        <li>Training metrics derived from the health data (e.g., thresholds, recovery status) may be included in AI-based coaching text generation (see Section 6.1). Injury information you enter during onboarding may also be included in those texts.</li>
         <li>On first connection, the App backfills the last 28 days of health data to establish a stable baseline</li>
       </ul>
       <p>Connecting Apple Health or Health Connect is <strong>entirely optional</strong>. You can use all other features of the App without it. You can disconnect at any time in the App under Settings &rarr; Connections, which stops further data synchronization. Previously synced data remains in your account until you request deletion.</p>
@@ -490,6 +494,8 @@
           <tr><td>Weekly League: groups, points and places of past weeks</td><td>As long as your account is active</td></tr>
           <tr><td>Weekly League: reactions and phrases</td><td>Until the end of the league week (Monday, 12 noon), at the latest until your account is deleted</td></tr>
           <tr><td>Coach memory</td><td>Until you delete a note or turn the coach memory off, at the latest until your account is deleted</td></tr>
+          <tr><td>Well-being entries</td><td>As long as your account is active</td></tr>
+          <tr><td>Food entries and daily goal</td><td>Until you delete the entry or the goal, at the latest until your account is deleted</td></tr>
           <tr><td>Profile photo</td><td>Until you replace or remove it, at the latest until your account is deleted</td></tr>
           <tr><td>Your device location (weather)</td><td>Not stored; the App keeps it in memory only while it is running</td></tr>
           <tr><td>Home location, travel location you set yourself</td><td>Until you remove it, at the latest until your account is deleted</td></tr>
