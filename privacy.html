@@ -40,7 +40,7 @@
       </div>
 
       <h1>Privacy Policy</h1>
-      <p class="legal-meta">Version 1.25 &middot; Last updated: December 2026</p>
+      <p class="legal-meta">Version 1.26 &middot; Last updated: December 2026</p>
 
       <hr>
 
@@ -94,7 +94,7 @@
           <tr><td><strong>Intervals.icu</strong></td><td>Training activities and performance data</td><td>Training analysis, plan optimization</td></tr>
           <tr><td><strong>Garmin Connect</strong></td><td>Training activities (duration, distance, pace, heart rate, power, lap data, elevation, cadence, device name); daily wellness summaries (resting heart rate, steps, respiration rate); sleep (duration, score, quality); heart rate variability (HRV) &ndash; see Section 6.8</td><td>Training analysis, baseline calculation, training readiness, workout push to watch</td></tr>
           <tr><td><strong>ROUVY</strong></td><td>Completed indoor rides (duration, distance, elevation gain, energy expenditure, normalized power, intensity factor, training stress score) &ndash; see Section 6.9</td><td>Training analysis, matching planned bike sessions, workout push to ROUVY</td></tr>
-          <tr><td><strong>Apple Health / HealthKit</strong> (iOS)</td><td>Heart rate variability (HRV SDNN), resting heart rate, heart rate during sleep (read only on the device to calculate the resting heart rate, and not stored), sleep duration and stages</td><td>Recovery assessment, training readiness</td></tr>
+          <tr><td><strong>Apple Health / HealthKit</strong> (iOS)</td><td>Heart rate variability (HRV SDNN), resting heart rate, heart rate during sleep (read only on the device to calculate the resting heart rate, and not stored), sleep duration and stages. Your workouts from Apple&rsquo;s Workout app (sport, time, duration, distance, pace, heart rate, power, cadence, swim strokes, laps, elevation gain, GPS route, device name and the planned session you started from). During strength training with the Race Mind app on Apple Watch: heart rate and active energy (only on your devices) &ndash; see Section 6.4</td><td>Recovery assessment, training readiness, training analysis, matching planned sessions, strength training on the watch</td></tr>
           <tr><td><strong>Google Health Connect</strong> (Android)</td><td>Heart rate variability (HRV RMSSD), resting heart rate, sleep sessions and stages</td><td>Recovery assessment, training readiness</td></tr>
         </tbody>
       </table>
@@ -327,6 +327,9 @@
         <li>Training metrics derived from the health data (e.g., thresholds, recovery status) may be included in AI-based coaching text generation (see Section 6.1). Injury information you enter during onboarding may also be included in those texts.</li>
         <li>On first connection, the App backfills the last 28 days of health data to establish a stable baseline</li>
       </ul>
+      <p><strong>Workouts from Apple Health (iOS only):</strong> If you have connected Apple Health, the App imports workouts you recorded with Apple&rsquo;s Workout app, from the last 7 days at most. This covers sport, start time, duration, distance, pace, heart rate, power, cadence, swim strokes, laps, elevation gain, the GPS route and the device name. If you started a planned Race Mind session on your watch, we also read which one it was so we can match it correctly. We store this data in your account and analyze it as described in Section 6.2.</p>
+      <p><strong>Race Mind on Apple Watch:</strong> The app on your watch shows you your plan. It receives the plan from your iPhone and has no login of its own. The only thing it downloads from the internet is exercise videos. When it guides you through a strength session, it reads your heart rate and active energy with your permission and saves the workout to Apple Health. Heart rate and active energy stay on your devices and in Apple Health; we do not transmit them to our servers. In your account we store the start and duration of the session, your sets with reps and weight, and how hard it felt. Strength training also works without this permission, just without heart rate.</p>
+      <p><strong>Food from your nutrition app (optional, separate switch):</strong> If you turn it on, the App reads calories, carbohydrates, protein and fat of the app you choose from Apple Health or Health Connect, the first time for the last 7 days. We store the total per day and the name of the app, not individual meals. We show these values to you in the App. Your coach and AI services do not receive them; the coach only learns that an app is connected. If you turn it off, we delete the imported values.</p>
       <p>Connecting Apple Health or Health Connect is <strong>entirely optional</strong>. You can use all other features of the App without it. You can disconnect at any time in the App under Settings &rarr; Connections, which stops further data synchronization. Previously synced data remains in your account until you request deletion.</p>
       <ul>
         <li><strong>Legal basis:</strong> Art. 9(2)(a) GDPR &ndash; Explicit consent (you actively choose to connect and grant permissions via the platform&rsquo;s permission dialog)</li>
@@ -496,6 +499,7 @@
           <tr><td>Coach memory</td><td>Until you delete a note or turn the coach memory off, at the latest until your account is deleted</td></tr>
           <tr><td>Well-being entries</td><td>As long as your account is active</td></tr>
           <tr><td>Food entries and daily goal</td><td>Until you delete the entry or the goal, at the latest until your account is deleted</td></tr>
+          <tr><td>Imported food values</td><td>Until you turn the switch off, at the latest until your account is deleted</td></tr>
           <tr><td>Profile photo</td><td>Until you replace or remove it, at the latest until your account is deleted</td></tr>
           <tr><td>Your device location (weather)</td><td>Not stored; the App keeps it in memory only while it is running</td></tr>
           <tr><td>Home location, travel location you set yourself</td><td>Until you remove it, at the latest until your account is deleted</td></tr>
