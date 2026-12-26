@@ -9,6 +9,13 @@ export function dateToLocalStr(date) {
 export function todayLocalStr() {
     return dateToLocalStr(new Date());
 }
+/** Full clock time (`h:mm:ss` / `m:ss`) for finish times and records. */
+export function formatClock(seconds) {
+    const hours = Math.floor(seconds / 3600);
+    const minutes = Math.floor((seconds % 3600) / 60);
+    const tail = Math.floor(seconds % 60).toString().padStart(2, '0');
+    return hours > 0 ? `${hours}:${minutes.toString().padStart(2, '0')}:${tail}` : `${minutes}:${tail}`;
+}
 /**
  * Display a Date as dd.mm.yyyy (always two-digit day/month). Use for any user-
  * facing date that should be unambiguous and aligned. `Date.toLocaleDateString()`
@@ -38,6 +45,19 @@ export function formatWeekRange(weekStart) {
     sunday.setDate(sunday.getDate() + 6);
     const dm = (d) => `${String(d.getDate()).padStart(2, '0')}.${String(d.getMonth() + 1).padStart(2, '0')}.`;
     return `${dm(monday)} – ${dm(sunday)}`;
+}
+/**
+ * The day of the month of a week's day (0 = Monday), from the week's Monday
+ * `YYYY-MM-DD`: the planner's `MO 21`. Null without a valid week.
+ */
+export function weekDayOfMonth(weekStart, day) {
+    if (!weekStart)
+        return null;
+    const date = new Date(weekStart + 'T00:00:00');
+    if (Number.isNaN(date.getTime()))
+        return null;
+    date.setDate(date.getDate() + day);
+    return date.getDate();
 }
 /** A local `YYYY-MM-DD` as `19.11.` — numeric, so German and English read alike (see formatWeekRange). */
 export function formatDayMonth(iso) {

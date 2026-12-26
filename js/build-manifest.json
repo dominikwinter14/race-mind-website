@@ -9,7 +9,7 @@
     "lib/athleteLevel.ts": "b474cc7beb07eeaf99322db2dfa5ecf73f4430a3518e9b765d35dc7095410431",
     "lib/improvementHeadroom.ts": "ab291ead5aed6dbcd719a2892c98c28578489496f04c57e96dfe3b4aaeb1ed4b",
     "lib/onboardingRaceDay.ts": "ddcbffadd76c47213af826536c5d6beed0dd9db55aaa86f63cc8f8509e95b6cb",
-    "lib/format.ts": "08c4fcfa13a66255f498c09b8b1013d3dda0082c195441513f78d3a764118d01",
+    "lib/format.ts": "3c4bdd00bbba5f23cf7cd30d79e503cccc19047f4c03a7abd20e9dc678697bc7",
     "lib/thresholdBounds.ts": "d8329fb2e2688ae3aa791b8242fade0cc1e7db6ffb3bbc6d2d2ae49d0834f528",
     "lib/prognosisLegs.ts": "c9114eab9346d91b54e06106bb5633e2703d2ad926f93dd1eb54522c4cece447",
     "constants/raceVolume.ts": "e79eb4128bd082665aab224b0a8100450d5cb5be5cd335cfec1f7f7ef39c44a7"
