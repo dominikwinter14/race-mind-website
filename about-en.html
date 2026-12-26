@@ -4,6 +4,8 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>RaceMind &ndash; About us</title>
+  <meta name="theme-color" content="#050505" media="(prefers-color-scheme: dark)">
+  <meta name="theme-color" content="#F5F5F7" media="(prefers-color-scheme: light)">
   <meta name="description" content="Why RaceMind exists: born from preparing for Challenge Roth, built for training that fits a full life. Developed in Freiburg, Germany.">
   <link rel="canonical" href="https://race-mind.com/about-en.html">
   <link rel="alternate" hreflang="de" href="https://race-mind.com/about.html">
@@ -22,7 +24,7 @@
     .ab-hero .lang-toggle { justify-content: center; margin-bottom: 1.5rem; }
     .ab-eyebrow {
       display: inline-block; font-size: 0.8rem; font-weight: 600;
-      letter-spacing: 0.12em; text-transform: uppercase; color: var(--primary);
+      letter-spacing: 0.12em; text-transform: uppercase; color: var(--accent-text);
       margin-bottom: 0.75rem;
     }
     .ab-title { font-size: clamp(2rem, 6vw, 3.25rem); font-weight: 800; line-height: 1.1; margin-bottom: 1rem; }
@@ -35,10 +37,10 @@
     .ab-photo { margin: 0; }
     .ab-photo img {
       width: 100%; height: auto; aspect-ratio: 4 / 5; object-fit: cover;
-      border-radius: var(--radius-lg); border: 1px solid rgba(255, 255, 255, 0.06);
+      border-radius: var(--radius-lg); border: 1px solid color-mix(in srgb, var(--foreground) 6%, transparent);
     }
     .ab-story h2 { font-size: clamp(1.5rem, 3.5vw, 2.25rem); font-weight: 700; line-height: 1.2; margin-bottom: 1.25rem; }
-    .ab-story p { color: rgba(255, 255, 255, 0.85); font-size: 1.05rem; line-height: 1.75; }
+    .ab-story p { color: color-mix(in srgb, var(--foreground) 85%, transparent); font-size: 1.05rem; line-height: 1.75; }
     .ab-story p + p { margin-top: 1rem; }
     .ab-sign { margin-top: 1.75rem; line-height: 1.4; }
     .ab-sign strong { display: block; font-size: 1.05rem; }
@@ -91,7 +93,7 @@
         <a href="about-en.html" class="active">EN</a>
       </div>
       <p class="ab-eyebrow">About RaceMind</p>
-      <h1 class="ab-title">Training that fits <span class="gradient-text">a full life.</span></h1>
+      <h1 class="ab-title">Training that fits <span class="accent-display">a full life.</span></h1>
       <p class="ab-sub">RaceMind grew out of a triathlon build of its own, made by someone who has to fit family, a company and training into the same week.</p>
     </header>
 
@@ -165,7 +167,7 @@
       <div class="hero-glow hero-glow--orange"></div>
       <div class="hero-glow hero-glow--cyan"></div>
       <div class="container download-inner">
-        <h2 class="reveal">Sounds like your week?<br><span class="gradient-text">Try it yourself.</span></h2>
+        <h2 class="reveal">Sounds like your week?<br><span class="accent-display">Try it yourself.</span></h2>
         <p class="reveal" style="color: var(--muted); margin-bottom: 1.75rem;">Free for 14 days &middot; no payment details required &middot; cancel anytime.</p>
         <div class="download-buttons reveal">
           <a href="https://apps.apple.com/app/race-mind/id6759935305" class="store-btn store-btn--ios">

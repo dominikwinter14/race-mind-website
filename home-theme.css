@@ -1,0 +1,45 @@
+/* Home pages (index.html, index-en.html) in light and dark. The shared tokens live in style.css. */
+
+:root {
+  --index-text: var(--secondary);
+}
+
+@media (prefers-color-scheme: light) {
+  :root:not([data-theme='dark']) {
+    --index-text: var(--muted);
+  }
+}
+
+:root[data-theme='light'] {
+  --index-text: var(--muted);
+}
+
+/* Only the big headline words keep the orange in light mode. */
+.hero-title span,
+.home-accent {
+  color: var(--primary);
+}
+
+.home-text-link,
+.home-compare-racemind h3 {
+  color: var(--accent-text);
+}
+
+.home-text-link:hover {
+  text-decoration-color: currentColor;
+}
+
+.home-index {
+  color: var(--index-text);
+}
+
+.btn-primary,
+.nav-links .btn-sm {
+  color: var(--on-accent);
+}
+
+.lang-toggle a {
+  background: var(--card);
+  backdrop-filter: none;
+  -webkit-backdrop-filter: none;
+}

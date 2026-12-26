@@ -40,11 +40,14 @@ function mountStage(stage) {
     }
     if (!visibleScreens.length) {
       visibleScreens = steps.map((step) => {
-        const image = step.querySelector('.home-stage-image').cloneNode();
-        image.alt = '';
-        return image;
+        const image = step.querySelector('.home-stage-image');
+        // The whole <picture>: its light source has to come along.
+        const shot = (image.closest('picture') ?? image).cloneNode(true);
+        screens.append(shot);
+        const copy = shot.querySelector('img') ?? shot;
+        copy.alt = '';
+        return copy;
       });
-      screens.replaceChildren(...visibleScreens);
       showScreen(0);
     }
     device.hidden = false;

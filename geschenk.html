@@ -4,6 +4,8 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Geschenk-Gutschein – RaceMind</title>
+  <meta name="theme-color" content="#050505" media="(prefers-color-scheme: dark)">
+  <meta name="theme-color" content="#F5F5F7" media="(prefers-color-scheme: light)">
   <meta name="description" content="Verschenk RaceMind Premium: 3, 6 oder 12 Monate digitaler Coach f&uuml;r Triathlon und Laufen. Gutschein sofort per Mail, kein Abo.">
   <link rel="canonical" href="https://race-mind.com/geschenk.html">
   <link rel="alternate" hreflang="de" href="https://race-mind.com/geschenk.html">
@@ -19,7 +21,7 @@
     .gift-steps li { margin-bottom: 0.4rem; }
     .gift-plans { display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 0.75rem; margin-bottom: 1.5rem; }
     .gift-plan input { position: absolute; opacity: 0; pointer-events: none; }
-    .gift-plan span { display: block; padding: 1rem; background: var(--card); border: 1px solid rgba(255, 255, 255, 0.08); border-radius: var(--radius); cursor: pointer; }
+    .gift-plan span { display: block; padding: 1rem; background: var(--card); border: 1px solid color-mix(in srgb, var(--foreground) 8%, transparent); border-radius: var(--radius); cursor: pointer; }
     .gift-plan input:checked + span { border-color: var(--primary); }
     .gift-plan input:focus-visible + span { outline: 2px solid var(--secondary); }
     .gift-plan strong { display: block; font-size: 1.1rem; }
@@ -31,7 +33,7 @@
       .gift-plan em { grid-column: 2; grid-row: 1 / span 2; margin: 0; }
     }
     .gift-form { max-width: none; }
-    .form-group select { width: 100%; padding: 0.75rem 1rem; background: var(--card); border: 1px solid rgba(255, 255, 255, 0.08); border-radius: var(--radius); color: var(--foreground); font-family: inherit; font-size: 0.9rem; }
+    .form-group select { width: 100%; padding: 0.75rem 1rem; background: var(--card); border: 1px solid color-mix(in srgb, var(--foreground) 8%, transparent); border-radius: var(--radius); color: var(--foreground); font-family: inherit; font-size: 0.9rem; }
     .gift-consent { display: flex; gap: 0.6rem; align-items: flex-start; font-size: 0.85rem; color: var(--muted); margin: 0.5rem 0 1rem; }
     .gift-consent a { color: var(--foreground); }
     .gift-bank { background: var(--card); border-radius: var(--radius); padding: 1rem; margin: 1rem 0; line-height: 1.7; }

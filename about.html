@@ -4,6 +4,8 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>RaceMind &ndash; &Uuml;ber uns</title>
+  <meta name="theme-color" content="#050505" media="(prefers-color-scheme: dark)">
+  <meta name="theme-color" content="#F5F5F7" media="(prefers-color-scheme: light)">
   <meta name="description" content="Warum es RaceMind gibt: entstanden aus der eigenen Vorbereitung auf die Challenge Roth, gebaut f&uuml;r Training, das in ein volles Leben passt. Entwickelt in Freiburg.">
   <link rel="canonical" href="https://race-mind.com/about.html">
   <link rel="alternate" hreflang="de" href="https://race-mind.com/about.html">
@@ -22,7 +24,7 @@
     .ab-hero .lang-toggle { justify-content: center; margin-bottom: 1.5rem; }
     .ab-eyebrow {
       display: inline-block; font-size: 0.8rem; font-weight: 600;
-      letter-spacing: 0.12em; text-transform: uppercase; color: var(--primary);
+      letter-spacing: 0.12em; text-transform: uppercase; color: var(--accent-text);
       margin-bottom: 0.75rem;
     }
     .ab-title { font-size: clamp(2rem, 6vw, 3.25rem); font-weight: 800; line-height: 1.1; margin-bottom: 1rem; }
@@ -35,15 +37,15 @@
     .ab-photo { margin: 0; }
     .ab-photo img {
       width: 100%; height: auto; aspect-ratio: 4 / 5; object-fit: cover;
-      border-radius: var(--radius-lg); border: 1px solid rgba(255, 255, 255, 0.06);
+      border-radius: var(--radius-lg); border: 1px solid color-mix(in srgb, var(--foreground) 6%, transparent);
     }
     .ab-story h2 { font-size: clamp(1.5rem, 3.5vw, 2.25rem); font-weight: 700; line-height: 1.2; margin-bottom: 1.25rem; }
-    .ab-story p { color: rgba(255, 255, 255, 0.85); font-size: 1.05rem; line-height: 1.75; }
+    .ab-story p { color: color-mix(in srgb, var(--foreground) 85%, transparent); font-size: 1.05rem; line-height: 1.75; }
     .ab-story p + p { margin-top: 1rem; }
     .ab-sign { margin-top: 1.75rem; line-height: 1.4; }
     .ab-sign strong { display: block; font-size: 1.05rem; }
     .ab-sign span { color: var(--muted); font-size: 0.9rem; }
-    .ab-reel { display: inline-block; margin-top: 1.5rem; color: var(--primary); font-weight: 600; font-size: 0.95rem; }
+    .ab-reel { display: inline-block; margin-top: 1.5rem; color: var(--accent-text); font-weight: 600; font-size: 0.95rem; }
     .ab-reel:hover { opacity: 0.85; }
 
     .ab-alt { background: var(--surface); }
@@ -51,7 +53,7 @@
     .ab-icon svg { width: 1.5rem; height: 1.5rem; }
     .ab-alt .trust-badge { background: var(--bg); }
     .ab-follow { text-align: center; margin-top: 2.5rem; color: var(--muted); font-size: 0.95rem; }
-    .ab-follow a { color: var(--primary); font-weight: 600; }
+    .ab-follow a { color: var(--accent-text); font-weight: 600; }
 
     .ab-web { margin-top: 0.5rem; color: var(--muted); font-size: 0.95rem; }
     .ab-web a { color: var(--foreground); font-weight: 600; }
@@ -95,7 +97,7 @@
         <a href="about-en.html">EN</a>
       </div>
       <p class="ab-eyebrow">&Uuml;ber RaceMind</p>
-      <h1 class="ab-title">Training, das in ein <span class="gradient-text">volles Leben passt.</span></h1>
+      <h1 class="ab-title">Training, das in ein <span class="accent-display">volles Leben passt.</span></h1>
       <p class="ab-sub">RaceMind ist aus einem eigenen Triathlon-Aufbau entstanden, gebaut von jemandem, der selbst Familie, Firma und Training unter einen Hut bringen muss.</p>
     </header>
 
@@ -171,7 +173,7 @@
       <div class="hero-glow hero-glow--orange"></div>
       <div class="hero-glow hero-glow--cyan"></div>
       <div class="container download-inner">
-        <h2 class="reveal">Klingt nach deinem Alltag?<br><span class="gradient-text">Probier&rsquo;s selbst.</span></h2>
+        <h2 class="reveal">Klingt nach deinem Alltag?<br><span class="accent-display">Probier&rsquo;s selbst.</span></h2>
         <p class="reveal" style="color: var(--muted); margin-bottom: 1.75rem;">14 Tage kostenlos &middot; ohne Zahlungsdaten &middot; jederzeit k&uuml;ndbar.</p>
         <div class="download-buttons reveal">
           <a href="https://apps.apple.com/app/race-mind/id6759935305" class="store-btn store-btn--ios">

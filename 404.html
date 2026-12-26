@@ -58,11 +58,8 @@
       outline-offset: 2px;
     }
 
-    .gradient-text {
-      background: linear-gradient(135deg, var(--primary), var(--secondary));
-      -webkit-background-clip: text;
-      -webkit-text-fill-color: transparent;
-      background-clip: text;
+    .accent-display {
+      color: var(--primary);
     }
 
     /* ── Invite (/friend/<code>, /r/<code>) ───────────────────────── */
@@ -101,7 +98,7 @@
     .avatar-ring {
       padding: 2px;
       border-radius: 999px;
-      background: linear-gradient(135deg, var(--primary), var(--secondary));
+      background: var(--primary);
       margin-bottom: 0.875rem;
     }
 
@@ -494,7 +491,7 @@
       <div class="voucher-main">
         <p class="eyebrow" id="eyebrow"></p>
         <div class="days">
-          <span class="days-number gradient-text">28</span>
+          <span class="days-number accent-display">28</span>
           <div class="days-text">
             <span class="days-unit" id="daysUnit"></span>
             <span class="days-free" id="daysFree"></span>
@@ -535,7 +532,7 @@
   <div class="not-found" id="notFoundView" style="display: none;">
     <div class="card">
       <img src="/favicon.png" alt="RaceMind" class="logo">
-      <h1 class="title"><span class="gradient-text" id="notFoundTitle"></span></h1>
+      <h1 class="title"><span class="accent-display" id="notFoundTitle"></span></h1>
       <p class="description" id="notFoundText"></p>
       <a href="/" class="back-link" id="notFoundBack"></a>
     </div>

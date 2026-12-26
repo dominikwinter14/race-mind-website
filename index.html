@@ -14,6 +14,9 @@
   <link rel="stylesheet" href="style.css">
   <link rel="stylesheet" href="concept.css">
   <link rel="stylesheet" href="home-v2.css">
+  <link rel="stylesheet" href="home-theme.css">
+  <meta name="theme-color" content="#050505" media="(prefers-color-scheme: dark)">
+  <meta name="theme-color" content="#F5F5F7" media="(prefers-color-scheme: light)">
   <script src="/js/store-buttons.js"></script>
   <script defer src="/js/store-links.js"></script>
   <script type="application/ld+json">
@@ -84,9 +87,18 @@
         <a class="home-rating" href="#testimonials"><span aria-hidden="true">&#9733;</span> 5,0 von 5 Sternen &middot; 111 Bewertungen</a>
       </div>
       <figure class="home-hero-device">
-        <img class="home-hero-shot is-active" width="800" height="1636" src="images/app-home-light-800.webp" srcset="images/app-home-light-600.webp 600w, images/app-home-light-800.webp 800w" sizes="(max-width: 768px) 260px, 350px" fetchpriority="high" alt="RaceMind App &ndash; Home mit Renn-Countdown, Wochenfortschritt und Einheiten der Woche">
-        <img class="home-hero-shot" width="800" height="1636" src="images/hero-plan-800.webp" srcset="images/hero-plan-600.webp 600w, images/hero-plan-800.webp 800w" sizes="(max-width: 768px) 260px, 350px" fetchpriority="low" aria-hidden="true" alt="RaceMind App &ndash; Trainingsplan mit Phasen">
-        <img class="home-hero-shot" width="800" height="1636" src="images/app-coach-chat-800.webp" srcset="images/app-coach-chat-600.webp 600w, images/app-coach-chat-800.webp 800w" sizes="(max-width: 768px) 260px, 350px" fetchpriority="low" aria-hidden="true" alt="RaceMind App &ndash; Coach-Chat mit Schnellaktionen">
+        <picture>
+          <source media="(prefers-color-scheme: light)" data-light-source srcset="images/shot-today-light-600.webp 600w, images/shot-today-light-800.webp 800w" sizes="(max-width: 768px) 260px, 350px">
+          <img class="home-hero-shot is-active" width="800" height="1636" src="images/shot-today-dark-800.webp" srcset="images/shot-today-dark-600.webp 600w, images/shot-today-dark-800.webp 800w" sizes="(max-width: 768px) 260px, 350px" fetchpriority="high" alt="RaceMind App &ndash; Startseite mit Renn-Countdown, Wochenfortschritt, Befinden und den Einheiten der Woche">
+        </picture>
+        <picture>
+          <source media="(prefers-color-scheme: light)" data-light-source srcset="images/shot-plan-light-600.webp 600w, images/shot-plan-light-800.webp 800w" sizes="(max-width: 768px) 260px, 350px">
+          <img class="home-hero-shot" width="800" height="1636" src="images/shot-plan-dark-800.webp" srcset="images/shot-plan-dark-600.webp 600w, images/shot-plan-dark-800.webp 800w" sizes="(max-width: 768px) 260px, 350px" fetchpriority="low" aria-hidden="true" alt="RaceMind App &ndash; Trainingsplan mit Phasen">
+        </picture>
+        <picture>
+          <source media="(prefers-color-scheme: light)" data-light-source srcset="images/shot-chat-light-600.webp 600w, images/shot-chat-light-800.webp 800w" sizes="(max-width: 768px) 260px, 350px">
+          <img class="home-hero-shot" width="800" height="1636" src="images/shot-chat-dark-800.webp" srcset="images/shot-chat-dark-600.webp 600w, images/shot-chat-dark-800.webp 800w" sizes="(max-width: 768px) 260px, 350px" fetchpriority="low" aria-hidden="true" alt="RaceMind App &ndash; Coach-Chat mit Schnellaktionen">
+        </picture>
       </figure>
       <ol class="home-questions" role="list">
         <li><a href="#q1" class="is-active"><span class="home-index" aria-hidden="true">01</span><span>Die Zielzeit steht &ndash; aber der Weg dahin noch nicht?</span></a></li>
@@ -101,16 +113,31 @@
     <div class="container">
       <p class="compat-label">Verbindet sich mit</p>
       <div class="compat-logos">
-        <img src="images/logo-garmin.webp" alt="Garmin" class="compat-logo compat-logo--natural">
+        <picture>
+          <source media="(prefers-color-scheme: light)" data-light-source srcset="images/logo-garmin-on-light.webp">
+          <img src="images/logo-garmin.webp" alt="Garmin" class="compat-logo compat-logo--natural">
+        </picture>
         <img src="images/logo-apple-watch.svg" alt="Apple Watch" class="compat-logo">
-        <img src="images/logo-coros.webp" alt="COROS" class="compat-logo compat-logo--natural">
-        <img src="images/logo-polar.webp" alt="Polar" class="compat-logo compat-logo--natural">
+        <picture>
+          <source media="(prefers-color-scheme: light)" data-light-source srcset="images/logo-coros-on-light.webp">
+          <img src="images/logo-coros.webp" alt="COROS" class="compat-logo compat-logo--natural">
+        </picture>
+        <picture>
+          <source media="(prefers-color-scheme: light)" data-light-source srcset="images/logo-polar-on-light.webp">
+          <img src="images/logo-polar.webp" alt="Polar" class="compat-logo compat-logo--natural">
+        </picture>
         <img src="images/logo-suunto.svg" alt="Suunto" class="compat-logo">
         <img src="images/logo-strava.svg" alt="Strava" class="compat-logo compat-logo--natural">
         <img src="images/logo-intervals.svg" alt="intervals.icu" class="compat-logo">
         <img src="images/logo-rouvy.svg" alt="ROUVY" class="compat-logo">
-        <img src="images/logo-zwift.webp" alt="Zwift" class="compat-logo compat-logo--natural compat-logo--stacked">
-        <img src="images/logo-mywhoosh.webp" alt="MyWhoosh" class="compat-logo compat-logo--natural compat-logo--tall">
+        <picture>
+          <source media="(prefers-color-scheme: light)" data-light-source srcset="images/logo-zwift-on-light.webp">
+          <img src="images/logo-zwift.webp" alt="Zwift" class="compat-logo compat-logo--natural compat-logo--stacked">
+        </picture>
+        <picture>
+          <source media="(prefers-color-scheme: light)" data-light-source srcset="images/logo-mywhoosh-on-light.webp">
+          <img src="images/logo-mywhoosh.webp" alt="MyWhoosh" class="compat-logo compat-logo--natural compat-logo--tall">
+        </picture>
       </div>
     </div>
   </section>
@@ -133,7 +160,10 @@
               <li><strong>Du verstehst dein Training</strong> &ndash; physiologische Hintergr&uuml;nde statt blindem Zonen-Abarbeiten.</li>
               <li><strong>Readiness-Check jeden Morgen</strong> &ndash; &bdquo;Heute kannst du pushen&ldquo; oder &bdquo;Nimm es locker&ldquo;, statt HRV-Charts.</li>
             </ul>
-            <img width="800" height="1636" src="images/app-analyse-800.webp" srcset="images/app-analyse-600.webp 600w, images/app-analyse-800.webp 800w" sizes="300px" loading="lazy" decoding="async" class="home-stage-image" alt="Trainingsauswertung mit Route, Kennzahlen, Zeit in den HF-Zonen und Coach-Fazit">
+            <picture>
+              <source media="(prefers-color-scheme: light)" data-light-source srcset="images/shot-analysis-light-600.webp 600w, images/shot-analysis-light-800.webp 800w" sizes="300px">
+              <img width="800" height="1636" src="images/shot-analysis-dark-800.webp" srcset="images/shot-analysis-dark-600.webp 600w, images/shot-analysis-dark-800.webp 800w" sizes="300px" loading="lazy" decoding="async" class="home-stage-image" alt="Trainingsauswertung mit Route, Kennzahlen, Zeit in den HF-Zonen und Coach-Fazit">
+            </picture>
           </article>
 <article class="home-stage-step" id="q2" data-stage-step>
             <p class="home-eyebrow"><span class="home-index">02</span> <span>Angemeldet ist. Und jetzt?</span></p>
@@ -145,7 +175,10 @@
               <li><strong>Sicher ans Ziel</strong> &ndash; die Engine drosselt bewusst: Schutz vor zu hart und zu viel.</li>
               <li><strong>Verpflegung trainieren, nicht nur planen</strong> &ndash; nach langen Einheiten tr&auml;gst du ein, was du genommen hast, und dein Kohlenhydrat-Ziel steigt Stufe f&uuml;r Stufe bis zum Rennziel (z.&thinsp;B. 60&nbsp;g/h im Marathon). Am Renntag bekommst du dazu den Pacing- und Verpflegungsplan.</li>
             </ul>
-            <img width="800" height="1636" src="images/hero-plan-marathon-800.webp" srcset="images/hero-plan-marathon-600.webp 600w, images/hero-plan-marathon-800.webp 800w" sizes="300px" loading="lazy" decoding="async" class="home-stage-image" alt="Trainingsplan mit Phasen und Volumenverlauf">
+            <picture>
+              <source media="(prefers-color-scheme: light)" data-light-source srcset="images/shot-marathon-light-600.webp 600w, images/shot-marathon-light-800.webp 800w" sizes="300px">
+              <img width="800" height="1636" src="images/shot-marathon-dark-800.webp" srcset="images/shot-marathon-dark-600.webp 600w, images/shot-marathon-dark-800.webp 800w" sizes="300px" loading="lazy" decoding="async" class="home-stage-image" alt="Trainingsplan mit Phasen und Volumenverlauf">
+            </picture>
           </article>
 <article class="home-stage-step" id="q3" data-stage-step>
             <p class="home-eyebrow"><span class="home-index">03</span> <span>Ein Coach w&auml;re gut. Aber 200&nbsp;&euro; im Monat?</span></p>
@@ -156,7 +189,10 @@
               <li><strong>Ein Coach, der antwortet</strong> &ndash; rund um die Uhr, mit deinen Daten und deinem Plan im Kontext.</li>
               <li><strong>Ein Coach, der handelt</strong> &ndash; &bdquo;Verschieb mein Intervalltraining auf Donnerstag&ldquo; &ndash; erledigt.</li>
             </ul>
-            <img width="800" height="1636" src="images/app-coach-sick-800.webp" srcset="images/app-coach-sick-600.webp 600w, images/app-coach-sick-800.webp 800w" sizes="300px" loading="lazy" decoding="async" class="home-stage-image" alt="Coach reagiert auf Krankheit und passt den Plan an">
+            <picture>
+              <source media="(prefers-color-scheme: light)" data-light-source srcset="images/shot-sick-light-600.webp 600w, images/shot-sick-light-800.webp 800w" sizes="300px">
+              <img width="800" height="1636" src="images/shot-sick-dark-800.webp" srcset="images/shot-sick-dark-600.webp 600w, images/shot-sick-dark-800.webp 800w" sizes="300px" loading="lazy" decoding="async" class="home-stage-image" alt="Coach empfiehlt bei Krankheit 3&ndash;5 Tage Pause und bietet an, den Plan anzupassen">
+            </picture>
           </article>
 <article class="home-stage-step" data-stage-step>
             <p class="home-eyebrow"><span class="home-index">04</span> <span>Wie sieht deine Woche aus?</span></p>
@@ -168,7 +204,10 @@
               <li><strong>Verletzungen ernst nehmen</strong> &ndash; du sagst, wie es der Wade diese Woche geht, und siehst sofort, was das f&uuml;r den Plan hei&szlig;t: etwa zwei statt drei L&auml;ufe, daf&uuml;r mehr Rad.</li>
               <li><strong>Dein Zyklus, wenn du willst</strong> &ndash; mit Cycle Tracking siehst du, ob deine Periode in die Woche f&auml;llt, und entscheidest: normal, leichter oder Ruhe. Jederzeit abschaltbar.</li>
             </ul>
-            <img width="800" height="1636" src="images/app-planer-800.webp" srcset="images/app-planer-600.webp 600w, images/app-planer-800.webp 800w" sizes="300px" loading="lazy" decoding="async" class="home-stage-image" alt="Wochenplaner mit Trainingsverf&uuml;gbarkeit, festen Einheiten und Periode diese Woche">
+            <picture>
+              <source media="(prefers-color-scheme: light)" data-light-source srcset="images/shot-planner-light-600.webp 600w, images/shot-planner-light-800.webp 800w" sizes="300px">
+              <img width="800" height="1636" src="images/shot-planner-dark-800.webp" srcset="images/shot-planner-dark-600.webp 600w, images/shot-planner-dark-800.webp 800w" sizes="300px" loading="lazy" decoding="async" class="home-stage-image" alt="Wochenplaner mit Trainingsverf&uuml;gbarkeit, Wetter und den Einheiten der Woche">
+            </picture>
           </article>
 <article class="home-stage-step" id="trainer" data-stage-step>
             <p class="home-eyebrow"><span class="home-index">05</span> <span>Und wenn es drau&szlig;en ungem&uuml;tlich wird?</span></p>
@@ -255,12 +294,16 @@
         </div>
         <div class="devices-shots">
           <div class="devices-browser">
-            <img width="1600" height="900" src="images/devices-browser-dark.webp" class="is-active" data-theme-shot="dark" loading="lazy" alt="RaceMind im Browser, dunkel: Wochenplan als Raster aller Tage mit Wochenfortschritt und Readiness">
-            <img width="1600" height="900" src="images/devices-browser-light.webp" data-theme-shot="light" loading="lazy" aria-hidden="true" alt="RaceMind im Browser, hell: Wochenplan als Raster aller Tage mit Wochenfortschritt und Readiness">
+            <picture>
+              <source media="(prefers-color-scheme: light)" data-light-source srcset="images/shot-device-browser-light.webp">
+              <img width="1600" height="900" src="images/shot-device-browser-dark.webp" class="is-active" loading="lazy" alt="RaceMind im Browser: Wochenplan als Raster aller Tage mit Wochenfortschritt">
+            </picture>
           </div>
           <div class="devices-phone">
-            <img width="700" height="1432" src="images/devices-phone-dark.webp" class="is-active" data-theme-shot="dark" loading="lazy" alt="RaceMind am Handy, dunkel: Startseite mit Rennen, Wochenfortschritt und den Einheiten der Woche">
-            <img width="700" height="1432" src="images/devices-phone-light.webp" data-theme-shot="light" loading="lazy" aria-hidden="true" alt="RaceMind am Handy, hell: Startseite mit Rennen, Wochenfortschritt und den Einheiten der Woche">
+            <picture>
+              <source media="(prefers-color-scheme: light)" data-light-source srcset="images/shot-device-phone-light.webp">
+              <img width="700" height="1432" src="images/shot-device-phone-dark.webp" class="is-active" loading="lazy" alt="RaceMind am Handy: Startseite mit Rennen, Wochenfortschritt und den Einheiten der Woche">
+            </picture>
           </div>
         </div>
       </div>
@@ -736,6 +779,7 @@
   <script type="module" src="js/home-hero.js"></script>
   <script type="module" src="js/home-stage.js"></script>
   <script type="module" src="js/home-week-scene.js"></script>
+  <script type="module" src="js/home-theme.js"></script>
 <!-- Cloudflare Web Analytics -->
 <script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "b0da8d71dcd94389a3ccf078dc6f5ed9"}'></script>
 <!-- End Cloudflare Web Analytics -->

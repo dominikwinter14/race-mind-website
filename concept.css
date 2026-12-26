@@ -137,14 +137,14 @@
   gap: 0.6rem;
   font-size: 0.875rem;
   font-weight: 600;
-  color: var(--primary);
+  color: var(--accent-text);
   letter-spacing: 1.5px;
   text-transform: uppercase;
   margin-bottom: 1rem;
 }
 
 .qa-eyebrow .qa-num {
-  color: var(--secondary);
+  color: var(--cool-text);
   font-variant-numeric: tabular-nums;
 }
 
@@ -259,7 +259,7 @@
   padding: 4px;
   border-radius: 0.85rem;
   background: var(--card);
-  border: 1px solid rgba(255, 255, 255, 0.06);
+  border: 1px solid color-mix(in srgb, var(--foreground) 6%, transparent);
 }
 
 .theme-switch button {
@@ -281,7 +281,7 @@
 
 .theme-switch button.is-active {
   background: rgba(255, 138, 0, 0.15);
-  color: var(--primary);
+  color: var(--accent-text);
 }
 
 .theme-switch button:focus-visible {
@@ -305,8 +305,8 @@
   aspect-ratio: 16 / 9;
   border-radius: 0.75rem;
   overflow: hidden;
-  border: 1px solid rgba(255, 255, 255, 0.08);
-  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.5);
+  border: 1px solid color-mix(in srgb, var(--foreground) 8%, transparent);
+  box-shadow: none;
 }
 
 .devices-phone {
