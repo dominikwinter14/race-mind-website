@@ -1076,7 +1076,7 @@ export async function writePrognosisToSupabase({ supabase, userId, prognosis, ed
     // write blew them away.
     const { data: existing, error: existingError } = await supabase
         .from('athlete_baseline')
-        .select('current_run_ef, current_bike_ef, current_swim_ef, consistency_score, acwr, weekly_training_load, avg_hours_per_week_28d, total_sessions_28d, current_ftp_estimated, current_run_threshold_pace_sec_km, current_css_pace_100m')
+        .select('*')
         .eq('user_id', userId)
         .maybeSingle();
     // 🚨 A failed read is not an empty row. supabase-js never throws; on a dead
@@ -1123,10 +1123,14 @@ export async function writePrognosisToSupabase({ supabase, userId, prognosis, ed
     const nextFtp = keepMeasured(existing?.current_ftp_estimated, stated.bike ? prognosis.derived_ftp : null, 'ftp_watts');
     const nextRunThreshold = keepMeasured(existing?.current_run_threshold_pace_sec_km, stated.run ? prognosis.derived_threshold_pace : null, 'run_threshold_pace_sec_km');
     const nextCss = keepMeasured(existing?.current_css_pace_100m, stated.swim ? prognosis.derived_css : null, 'css_pace_100m');
+    const runEfSeries = existing?.current_run_ef_series === undefined ? {} : {
+        current_run_ef_series: existing.current_run_ef == null ? null : existing.current_run_ef_series,
+    };
     const baselineData = {
         user_id: userId,
         // Carry over activity-derived fields so upsert doesn't null them out
         current_run_ef: existing?.current_run_ef ?? null,
+        ...runEfSeries,
         current_bike_ef: existing?.current_bike_ef ?? null,
         current_swim_ef: existing?.current_swim_ef ?? null,
         consistency_score: existing?.consistency_score ?? null,
@@ -1194,6 +1198,7 @@ export async function writePrognosisToSupabase({ supabase, userId, prognosis, ed
         race_day_source: prognosis.race_day_source ?? 'snapshot_only',
         // Carry over activity-derived EF values
         current_run_ef: existing?.current_run_ef ?? null,
+        ...runEfSeries,
         current_bike_ef: existing?.current_bike_ef ?? null,
         current_swim_ef: existing?.current_swim_ef ?? null,
         consistency_score: existing?.consistency_score ?? null,
