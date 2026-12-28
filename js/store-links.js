@@ -11,8 +11,9 @@
 
    The campaign is `utm_campaign` from the page URL (ig_ad, ig_bio,
    ig_story, bing_search), `web` without one. Links to the web app get the
-   same three UTM values when the visit came with a campaign. Nothing is stored on the device — the site
-   runs without a consent banner (Datenschutz 3.5) — so a visitor who opens
+   same three UTM values when the visit came with a campaign. This script stores nothing on the device and
+   needs no consent (Datenschutz 3.5; Google's own tag does, see
+   google-ads-consent.js), so a visitor who opens
    another page before tapping a store link arrives as `web`. /start/ builds
    the same links with its own copy of this logic.
 
