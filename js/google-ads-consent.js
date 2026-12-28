@@ -12,11 +12,17 @@
    localStorage: a yes loads the tag on the following pages too, a no is not
    asked again. While a yes is stored, the footer carries the link that takes
    it back, together with Google's cookies on our domain.
+
+   ACTIVE is the switch. Off since 28.12.2026: the 250 € credit for the first
+   conversion must not arrive before our own 1,200 € are spent (about
+   07.01.2027). Spend paid by a credit does not count towards the 800 € offer,
+   which ends on 20.01.; the 250 € offer ends on 27.01.
    ══════════════════════════════════════ */
 
 (function () {
   'use strict';
 
+  var ACTIVE = false;
   var TAG_ID = 'AW-18587933175';
   var CONVERSION = TAG_ID + '/AG5BCPub6tYdEPeztZ9F';
   var KEY = 'rm_consent_google_ads';
@@ -105,8 +111,8 @@
   }
 
   function revoke() {
+    if (loaded) gtag('consent', 'update', { ad_storage: 'denied', ad_user_data: 'denied' });
     loaded = false;
-    gtag('consent', 'update', { ad_storage: 'denied', ad_user_data: 'denied' });
     writeAnswer('denied');
     dropGoogleData();
     window.location.reload(); // the page comes back without Google's script
@@ -172,8 +178,10 @@
 
   var answer = readAnswer();
   if (answer === 'granted') {
-    loadTag();
-  } else if (answer !== 'denied') {
+    // Switched off, an earlier yes can still be taken back.
+    if (ACTIVE) loadTag();
+    else addRevokeLink();
+  } else if (ACTIVE && answer !== 'denied') {
     var params = new URLSearchParams(window.location.search);
     if (CLICK_IDS.some(function (id) { return params.get(id); })) showBanner();
   }
