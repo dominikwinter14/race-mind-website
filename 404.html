@@ -491,7 +491,7 @@
       <div class="voucher-main">
         <p class="eyebrow" id="eyebrow"></p>
         <div class="days">
-          <span class="days-number accent-display">28</span>
+          <span class="days-number accent-display" id="daysNumber">28</span>
           <div class="days-text">
             <span class="days-unit" id="daysUnit"></span>
             <span class="days-free" id="daysFree"></span>
@@ -547,6 +547,10 @@
     // once, older apps still send a request (until the OTA on 1.9.2), so they
     // promise the four weeks, not when the friendship starts.
     // Each line below is [bold lead, rest].
+    // A partner's campaign: more free weeks with this code until then (referral_perks,
+    // migration 1068, holds the same dates). A row that is over changes nothing.
+    var CAMPAIGNS = { marc0406: { weeks: 8, until: '2027-01-05T23:00:00Z' } };
+
     var t = isDE ? {
       friend: {
         title: '{name} lädt dich zu RaceMind ein',
@@ -698,6 +702,15 @@
       var capitalName = name ? name.charAt(0).toUpperCase() + name.slice(1) : '';
 
       document.getElementById('friendView').style.display = '';
+
+      var campaign = CAMPAIGNS[code.toLowerCase()];
+      if (campaign && Date.now() < Date.parse(campaign.until)) {
+        var inWeeks = function (text) { return text.replace(/\b4 (Wochen|weeks)\b/g, campaign.weeks + ' $1'); };
+        t.primary = inWeeks(t.primary);
+        t.fineprint = inWeeks(t.fineprint);
+        subset.step2 = subset.step2.map(inWeeks);
+        document.getElementById('daysNumber').textContent = String(campaign.weeks * 7);
+      }
 
       // Who invites: their initial, or the logo when the code carries no name.
       var avatar = document.getElementById('avatar');
