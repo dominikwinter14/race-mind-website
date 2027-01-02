@@ -105,6 +105,33 @@ body {
   border-color: var(--home-line);
 }
 
+/* On a computer the stores are a dead end: the browser version comes first and
+   both stores step back. Touch devices keep the row without it.
+   "So funktioniert's" steps aside here, the row has no room for a fourth. */
+.hero-cta .hero-browser {
+  display: none;
+}
+
+@media (min-width: 769px) and (hover: hover) and (pointer: fine) {
+  .hero-cta .hero-browser {
+    display: inline-flex;
+    order: -3;
+    padding: 0.95rem 1.6rem;
+    font-size: 0.95rem;
+  }
+
+  .hero-cta .store-btn {
+    padding-inline: 1.35rem;
+    background: var(--surface);
+    color: var(--foreground);
+    border: 1px solid color-mix(in srgb, var(--foreground) 10%, transparent);
+  }
+
+  .hero-cta .btn-secondary {
+    display: none;
+  }
+}
+
 .home-rating {
   display: inline-flex;
   align-items: baseline;
