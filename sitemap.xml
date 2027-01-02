@@ -94,6 +94,10 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://race-mind.com/triathlon/</loc>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://race-mind.com/events/egmond-halve-marathon.html</loc>
     <xhtml:link rel="alternate" hreflang="de" href="https://race-mind.com/events/egmond-halve-marathon.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://race-mind.com/events/egmond-halve-marathon-en.html"/>
